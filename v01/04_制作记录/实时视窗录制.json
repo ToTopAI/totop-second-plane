@@ -1,0 +1,16 @@
+{
+  "frames": 480,
+  "expected": 480,
+  "rate": 24,
+  "codec": "AVC1 (WebCodecs canvas)",
+  "bytes": 16376528,
+  "packets": 480,
+  "seconds": 19.96040000000596,
+  "peak": 0,
+  "errors": [],
+  "gl": [
+    0,
+    186,
+    4
+  ]
+}

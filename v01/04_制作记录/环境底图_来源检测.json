@@ -1,0 +1,94 @@
+{
+  "generated_at": "2026-12-22T04:48:12.496570+00:00",
+  "inputs": [
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1672,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 941
+          }
+        ]
+      },
+      "path": "v01/03_三维预演/高空云海_环境底图.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "385410800",
+          "duration": "0.040000",
+          "filename": "v01/03_三维预演/高空云海_环境底图.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "1927054",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1672,
+            "coded_width": 941,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1672,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 941
+          }
+        ]
+      },
+      "sha256": "0961a6a48b97f20a9aa72b5e900cab93bbdb380bfc2f223d42a5525ea1364584",
+      "volume_scans": []
+    }
+  ]
+}
