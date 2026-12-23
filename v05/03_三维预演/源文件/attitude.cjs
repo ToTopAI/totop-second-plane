@@ -1,0 +1,5 @@
+const fs=require('fs'),path=require('path');
+(async()=>{const {b,pg}=await require('./browser.cjs')();try{await pg.goto(require('url').pathToFileURL(__dirname+'/view.html').href);await pg.waitForFunction('window.ready===true',{timeout:10000});
+const c=await pg.evaluate(()=>{const x=[-.39,0,.39,.77],y=[-.47,-.11,.23,.57];let dst=document.createElement('canvas');dst.width=4*244;dst.height=4*164;let ctx=dst.getContext('2d');
+for(let j=0;j<4;j++)for(let k=0;k<4;k++){window.degTest(x[k],y[j]);let can=document.querySelector('canvas');ctx.drawImage(can,233,618,202,137,244*k,164*j,244,164);ctx.fillStyle="#ffffff";ctx.fillText(x[k]+"/"+y[j],244*k+2,j*164+16)}
+return dst.toDataURL("image/jpeg",.95).split(',')[1]});fs.writeFileSync('contact-flight-study.jpg',Buffer.from(c,'base64'))}finally{await b.close()}})()

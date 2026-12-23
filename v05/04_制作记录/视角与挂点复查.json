@@ -1,0 +1,5192 @@
+{
+  "film": "第二架_24秒_修订版.mp4",
+  "sha256": "D0F63DDAB7C76AE279AB704D70638B1809E8E369EA98F0A9B3E5EFDC4CD1EFF3",
+  "source": "flight.js reportPose / motionAudit at 24 fps, zero-based, scene units",
+  "notes": "distanceWingToNose = Euclidean distance between the two animated contact points before/after pickup. This is not material strain. forelegLastSection = rounded length of limb 1 segment 2, measured in scene coordinates. No screen-space inference.",
+  "data": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "verticalFovDeg": 51.73,
+      "forelegLastSection": 872,
+      "wingDeg": -0.115,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 139.288
+    },
+    {
+      "frame": 1,
+      "seconds": 0.0417,
+      "verticalFovDeg": 51.73,
+      "forelegLastSection": 872,
+      "wingDeg": -0.111,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 137.51
+    },
+    {
+      "frame": 2,
+      "seconds": 0.0833,
+      "verticalFovDeg": 51.74,
+      "forelegLastSection": 872,
+      "wingDeg": -0.099,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 135.732
+    },
+    {
+      "frame": 3,
+      "seconds": 0.125,
+      "verticalFovDeg": 51.75,
+      "forelegLastSection": 872,
+      "wingDeg": -0.082,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 133.954
+    },
+    {
+      "frame": 4,
+      "seconds": 0.1667,
+      "verticalFovDeg": 51.76,
+      "forelegLastSection": 872,
+      "wingDeg": -0.059,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 132.176
+    },
+    {
+      "frame": 5,
+      "seconds": 0.2083,
+      "verticalFovDeg": 51.78,
+      "forelegLastSection": 872,
+      "wingDeg": -0.036,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 130.397
+    },
+    {
+      "frame": 6,
+      "seconds": 0.25,
+      "verticalFovDeg": 51.8,
+      "forelegLastSection": 872,
+      "wingDeg": -0.015,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 128.616
+    },
+    {
+      "frame": 7,
+      "seconds": 0.2917,
+      "verticalFovDeg": 51.83,
+      "forelegLastSection": 872,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 126.834
+    },
+    {
+      "frame": 8,
+      "seconds": 0.3333,
+      "verticalFovDeg": 51.85,
+      "forelegLastSection": 873,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 125.049
+    },
+    {
+      "frame": 9,
+      "seconds": 0.375,
+      "verticalFovDeg": 51.88,
+      "forelegLastSection": 873,
+      "wingDeg": -0.015,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 123.262
+    },
+    {
+      "frame": 10,
+      "seconds": 0.4167,
+      "verticalFovDeg": 51.92,
+      "forelegLastSection": 874,
+      "wingDeg": -0.042,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 121.471
+    },
+    {
+      "frame": 11,
+      "seconds": 0.4583,
+      "verticalFovDeg": 51.95,
+      "forelegLastSection": 874,
+      "wingDeg": -0.08,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 119.678
+    },
+    {
+      "frame": 12,
+      "seconds": 0.5,
+      "verticalFovDeg": 51.99,
+      "forelegLastSection": 875,
+      "wingDeg": -0.122,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 117.881
+    },
+    {
+      "frame": 13,
+      "seconds": 0.5417,
+      "verticalFovDeg": 52.03,
+      "forelegLastSection": 876,
+      "wingDeg": -0.163,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 116.081
+    },
+    {
+      "frame": 14,
+      "seconds": 0.5833,
+      "verticalFovDeg": 52.07,
+      "forelegLastSection": 877,
+      "wingDeg": -0.195,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 114.277
+    },
+    {
+      "frame": 15,
+      "seconds": 0.625,
+      "verticalFovDeg": 52.11,
+      "forelegLastSection": 878,
+      "wingDeg": -0.217,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 112.469
+    },
+    {
+      "frame": 16,
+      "seconds": 0.6667,
+      "verticalFovDeg": 52.15,
+      "forelegLastSection": 879,
+      "wingDeg": -0.228,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 110.656
+    },
+    {
+      "frame": 17,
+      "seconds": 0.7083,
+      "verticalFovDeg": 52.2,
+      "forelegLastSection": 880,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 108.84
+    },
+    {
+      "frame": 18,
+      "seconds": 0.75,
+      "verticalFovDeg": 52.24,
+      "forelegLastSection": 881,
+      "wingDeg": -0.224,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 107.017
+    },
+    {
+      "frame": 19,
+      "seconds": 0.7917,
+      "verticalFovDeg": 52.29,
+      "forelegLastSection": 882,
+      "wingDeg": -0.215,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 105.185
+    },
+    {
+      "frame": 20,
+      "seconds": 0.8333,
+      "verticalFovDeg": 52.33,
+      "forelegLastSection": 883,
+      "wingDeg": -0.202,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 103.345
+    },
+    {
+      "frame": 21,
+      "seconds": 0.875,
+      "verticalFovDeg": 52.38,
+      "forelegLastSection": 884,
+      "wingDeg": -0.187,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 101.499
+    },
+    {
+      "frame": 22,
+      "seconds": 0.9167,
+      "verticalFovDeg": 52.43,
+      "forelegLastSection": 885,
+      "wingDeg": -0.17,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 99.651
+    },
+    {
+      "frame": 23,
+      "seconds": 0.9583,
+      "verticalFovDeg": 52.47,
+      "forelegLastSection": 886,
+      "wingDeg": -0.152,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 97.803
+    },
+    {
+      "frame": 24,
+      "seconds": 1.0,
+      "verticalFovDeg": 52.52,
+      "forelegLastSection": 887,
+      "wingDeg": -0.133,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 95.957
+    },
+    {
+      "frame": 25,
+      "seconds": 1.0417,
+      "verticalFovDeg": 52.57,
+      "forelegLastSection": 888,
+      "wingDeg": -0.114,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 94.117
+    },
+    {
+      "frame": 26,
+      "seconds": 1.0833,
+      "verticalFovDeg": 52.61,
+      "forelegLastSection": 888,
+      "wingDeg": -0.096,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 92.283
+    },
+    {
+      "frame": 27,
+      "seconds": 1.125,
+      "verticalFovDeg": 52.66,
+      "forelegLastSection": 889,
+      "wingDeg": -0.078,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 90.461
+    },
+    {
+      "frame": 28,
+      "seconds": 1.1667,
+      "verticalFovDeg": 52.7,
+      "forelegLastSection": 890,
+      "wingDeg": -0.062,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 88.65
+    },
+    {
+      "frame": 29,
+      "seconds": 1.2083,
+      "verticalFovDeg": 52.74,
+      "forelegLastSection": 891,
+      "wingDeg": -0.047,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 86.855
+    },
+    {
+      "frame": 30,
+      "seconds": 1.25,
+      "verticalFovDeg": 52.78,
+      "forelegLastSection": 892,
+      "wingDeg": -0.033,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 85.078
+    },
+    {
+      "frame": 31,
+      "seconds": 1.2917,
+      "verticalFovDeg": 52.82,
+      "forelegLastSection": 893,
+      "wingDeg": -0.021,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 83.322
+    },
+    {
+      "frame": 32,
+      "seconds": 1.3333,
+      "verticalFovDeg": 52.85,
+      "forelegLastSection": 894,
+      "wingDeg": -0.011,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 81.593
+    },
+    {
+      "frame": 33,
+      "seconds": 1.375,
+      "verticalFovDeg": 52.89,
+      "forelegLastSection": 895,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 79.884
+    },
+    {
+      "frame": 34,
+      "seconds": 1.4167,
+      "verticalFovDeg": 52.92,
+      "forelegLastSection": 896,
+      "wingDeg": 0.006,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 78.185
+    },
+    {
+      "frame": 35,
+      "seconds": 1.4583,
+      "verticalFovDeg": 52.95,
+      "forelegLastSection": 897,
+      "wingDeg": 0.012,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 76.49
+    },
+    {
+      "frame": 36,
+      "seconds": 1.5,
+      "verticalFovDeg": 52.98,
+      "forelegLastSection": 898,
+      "wingDeg": 0.018,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 74.792
+    },
+    {
+      "frame": 37,
+      "seconds": 1.5417,
+      "verticalFovDeg": 53,
+      "forelegLastSection": 899,
+      "wingDeg": 0.024,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.083
+    },
+    {
+      "frame": 38,
+      "seconds": 1.5833,
+      "verticalFovDeg": 53.03,
+      "forelegLastSection": 900,
+      "wingDeg": 0.029,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.329
+    },
+    {
+      "frame": 39,
+      "seconds": 1.625,
+      "verticalFovDeg": 53.06,
+      "forelegLastSection": 901,
+      "wingDeg": 0.036,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.594
+    },
+    {
+      "frame": 40,
+      "seconds": 1.6667,
+      "verticalFovDeg": 53.09,
+      "forelegLastSection": 902,
+      "wingDeg": 0.043,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.009
+    },
+    {
+      "frame": 41,
+      "seconds": 1.7083,
+      "verticalFovDeg": 53.12,
+      "forelegLastSection": 903,
+      "wingDeg": 0.052,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 66.729
+    },
+    {
+      "frame": 42,
+      "seconds": 1.75,
+      "verticalFovDeg": 53.15,
+      "forelegLastSection": 904,
+      "wingDeg": 0.063,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 65.88
+    },
+    {
+      "frame": 43,
+      "seconds": 1.7917,
+      "verticalFovDeg": 53.18,
+      "forelegLastSection": 905,
+      "wingDeg": 0.076,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 65.388
+    },
+    {
+      "frame": 44,
+      "seconds": 1.8333,
+      "verticalFovDeg": 53.22,
+      "forelegLastSection": 906,
+      "wingDeg": 0.091,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 65.263
+    },
+    {
+      "frame": 45,
+      "seconds": 1.875,
+      "verticalFovDeg": 53.27,
+      "forelegLastSection": 907,
+      "wingDeg": 0.109,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 66.044
+    },
+    {
+      "frame": 46,
+      "seconds": 1.9167,
+      "verticalFovDeg": 53.32,
+      "forelegLastSection": 908,
+      "wingDeg": 0.129,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 67.204
+    },
+    {
+      "frame": 47,
+      "seconds": 1.9583,
+      "verticalFovDeg": 53.37,
+      "forelegLastSection": 909,
+      "wingDeg": 0.15,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.322
+    },
+    {
+      "frame": 48,
+      "seconds": 2.0,
+      "verticalFovDeg": 53.44,
+      "forelegLastSection": 911,
+      "wingDeg": 0.172,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.369
+    },
+    {
+      "frame": 49,
+      "seconds": 2.0417,
+      "verticalFovDeg": 53.5,
+      "forelegLastSection": 912,
+      "wingDeg": 0.195,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.334
+    },
+    {
+      "frame": 50,
+      "seconds": 2.0833,
+      "verticalFovDeg": 53.57,
+      "forelegLastSection": 913,
+      "wingDeg": 0.216,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.158
+    },
+    {
+      "frame": 51,
+      "seconds": 2.125,
+      "verticalFovDeg": 53.65,
+      "forelegLastSection": 915,
+      "wingDeg": 0.235,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.795
+    },
+    {
+      "frame": 52,
+      "seconds": 2.1667,
+      "verticalFovDeg": 53.72,
+      "forelegLastSection": 916,
+      "wingDeg": 1.639,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.273
+    },
+    {
+      "frame": 53,
+      "seconds": 2.2083,
+      "verticalFovDeg": 53.8,
+      "forelegLastSection": 918,
+      "wingDeg": 1.567,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.586
+    },
+    {
+      "frame": 54,
+      "seconds": 2.25,
+      "verticalFovDeg": 53.87,
+      "forelegLastSection": 919,
+      "wingDeg": 0.378,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.752
+    },
+    {
+      "frame": 55,
+      "seconds": 2.2917,
+      "verticalFovDeg": 53.95,
+      "forelegLastSection": 921,
+      "wingDeg": -0.586,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.856
+    },
+    {
+      "frame": 56,
+      "seconds": 2.3333,
+      "verticalFovDeg": 54.02,
+      "forelegLastSection": 922,
+      "wingDeg": -0.547,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.974
+    },
+    {
+      "frame": 57,
+      "seconds": 2.375,
+      "verticalFovDeg": 54.09,
+      "forelegLastSection": 924,
+      "wingDeg": 0.187,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.087
+    },
+    {
+      "frame": 58,
+      "seconds": 2.4167,
+      "verticalFovDeg": 54.16,
+      "forelegLastSection": 925,
+      "wingDeg": 0.782,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.157
+    },
+    {
+      "frame": 59,
+      "seconds": 2.4583,
+      "verticalFovDeg": 54.22,
+      "forelegLastSection": 927,
+      "wingDeg": 0.744,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.168
+    },
+    {
+      "frame": 60,
+      "seconds": 2.5,
+      "verticalFovDeg": 54.28,
+      "forelegLastSection": 928,
+      "wingDeg": 0.261,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.136
+    },
+    {
+      "frame": 61,
+      "seconds": 2.5417,
+      "verticalFovDeg": 54.33,
+      "forelegLastSection": 930,
+      "wingDeg": -0.147,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.084
+    },
+    {
+      "frame": 62,
+      "seconds": 2.5833,
+      "verticalFovDeg": 54.37,
+      "forelegLastSection": 931,
+      "wingDeg": -0.165,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.029
+    },
+    {
+      "frame": 63,
+      "seconds": 2.625,
+      "verticalFovDeg": 54.41,
+      "forelegLastSection": 933,
+      "wingDeg": 0.096,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.969
+    },
+    {
+      "frame": 64,
+      "seconds": 2.6667,
+      "verticalFovDeg": 54.44,
+      "forelegLastSection": 935,
+      "wingDeg": 0.313,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.892
+    },
+    {
+      "frame": 65,
+      "seconds": 2.7083,
+      "verticalFovDeg": 54.46,
+      "forelegLastSection": 936,
+      "wingDeg": 0.289,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.792
+    },
+    {
+      "frame": 66,
+      "seconds": 2.75,
+      "verticalFovDeg": 54.47,
+      "forelegLastSection": 938,
+      "wingDeg": 0.092,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.672
+    },
+    {
+      "frame": 67,
+      "seconds": 2.7917,
+      "verticalFovDeg": 54.47,
+      "forelegLastSection": 940,
+      "wingDeg": -0.076,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.536
+    },
+    {
+      "frame": 68,
+      "seconds": 2.8333,
+      "verticalFovDeg": 21.98,
+      "forelegLastSection": 941,
+      "wingDeg": -0.089,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.392
+    },
+    {
+      "frame": 69,
+      "seconds": 2.875,
+      "verticalFovDeg": 21.95,
+      "forelegLastSection": 943,
+      "wingDeg": 0.012,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.241
+    },
+    {
+      "frame": 70,
+      "seconds": 2.9167,
+      "verticalFovDeg": 21.86,
+      "forelegLastSection": 945,
+      "wingDeg": 0.102,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.083
+    },
+    {
+      "frame": 71,
+      "seconds": 2.9583,
+      "verticalFovDeg": 21.72,
+      "forelegLastSection": 947,
+      "wingDeg": 0.099,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.923
+    },
+    {
+      "frame": 72,
+      "seconds": 3.0,
+      "verticalFovDeg": 21.55,
+      "forelegLastSection": 948,
+      "wingDeg": 0.029,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.76
+    },
+    {
+      "frame": 73,
+      "seconds": 3.0417,
+      "verticalFovDeg": 21.35,
+      "forelegLastSection": 950,
+      "wingDeg": -0.032,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.598
+    },
+    {
+      "frame": 74,
+      "seconds": 3.0833,
+      "verticalFovDeg": 21.14,
+      "forelegLastSection": 952,
+      "wingDeg": -0.034,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.442
+    },
+    {
+      "frame": 75,
+      "seconds": 3.125,
+      "verticalFovDeg": 20.94,
+      "forelegLastSection": 954,
+      "wingDeg": 0.008,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.294
+    },
+    {
+      "frame": 76,
+      "seconds": 3.1667,
+      "verticalFovDeg": 20.75,
+      "forelegLastSection": 956,
+      "wingDeg": 0.044,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.152
+    },
+    {
+      "frame": 77,
+      "seconds": 3.2083,
+      "verticalFovDeg": 20.58,
+      "forelegLastSection": 958,
+      "wingDeg": 0.042,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.019
+    },
+    {
+      "frame": 78,
+      "seconds": 3.25,
+      "verticalFovDeg": 20.45,
+      "forelegLastSection": 960,
+      "wingDeg": 0.011,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.894
+    },
+    {
+      "frame": 79,
+      "seconds": 3.2917,
+      "verticalFovDeg": 20.37,
+      "forelegLastSection": 962,
+      "wingDeg": -0.021,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.781
+    },
+    {
+      "frame": 80,
+      "seconds": 3.3333,
+      "verticalFovDeg": 20.35,
+      "forelegLastSection": 964,
+      "wingDeg": -0.031,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.682
+    },
+    {
+      "frame": 81,
+      "seconds": 3.375,
+      "verticalFovDeg": 20.36,
+      "forelegLastSection": 966,
+      "wingDeg": -0.027,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.597
+    },
+    {
+      "frame": 82,
+      "seconds": 3.4167,
+      "verticalFovDeg": 20.38,
+      "forelegLastSection": 968,
+      "wingDeg": -0.027,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.526
+    },
+    {
+      "frame": 83,
+      "seconds": 3.4583,
+      "verticalFovDeg": 20.4,
+      "forelegLastSection": 970,
+      "wingDeg": -0.042,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.465
+    },
+    {
+      "frame": 84,
+      "seconds": 3.5,
+      "verticalFovDeg": 20.44,
+      "forelegLastSection": 973,
+      "wingDeg": -0.071,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.404
+    },
+    {
+      "frame": 85,
+      "seconds": 3.5417,
+      "verticalFovDeg": 20.49,
+      "forelegLastSection": 975,
+      "wingDeg": -0.099,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.344
+    },
+    {
+      "frame": 86,
+      "seconds": 3.5833,
+      "verticalFovDeg": 20.54,
+      "forelegLastSection": 977,
+      "wingDeg": -0.12,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.284
+    },
+    {
+      "frame": 87,
+      "seconds": 3.625,
+      "verticalFovDeg": 20.6,
+      "forelegLastSection": 979,
+      "wingDeg": -0.134,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.223
+    },
+    {
+      "frame": 88,
+      "seconds": 3.6667,
+      "verticalFovDeg": 20.66,
+      "forelegLastSection": 982,
+      "wingDeg": -0.148,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.161
+    },
+    {
+      "frame": 89,
+      "seconds": 3.7083,
+      "verticalFovDeg": 20.73,
+      "forelegLastSection": 984,
+      "wingDeg": -0.167,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.098
+    },
+    {
+      "frame": 90,
+      "seconds": 3.75,
+      "verticalFovDeg": 20.81,
+      "forelegLastSection": 987,
+      "wingDeg": -0.188,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.036
+    },
+    {
+      "frame": 91,
+      "seconds": 3.7917,
+      "verticalFovDeg": 20.89,
+      "forelegLastSection": 989,
+      "wingDeg": -0.206,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.973
+    },
+    {
+      "frame": 92,
+      "seconds": 3.8333,
+      "verticalFovDeg": 20.97,
+      "forelegLastSection": 992,
+      "wingDeg": -0.218,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.904
+    },
+    {
+      "frame": 93,
+      "seconds": 3.875,
+      "verticalFovDeg": 21.05,
+      "forelegLastSection": 995,
+      "wingDeg": -0.224,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.831
+    },
+    {
+      "frame": 94,
+      "seconds": 3.9167,
+      "verticalFovDeg": 21.13,
+      "forelegLastSection": 998,
+      "wingDeg": -0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.737
+    },
+    {
+      "frame": 95,
+      "seconds": 3.9583,
+      "verticalFovDeg": 21.21,
+      "forelegLastSection": 1000,
+      "wingDeg": -0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.612
+    },
+    {
+      "frame": 96,
+      "seconds": 4.0,
+      "verticalFovDeg": 21.29,
+      "forelegLastSection": 1003,
+      "wingDeg": -0.225,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.463
+    },
+    {
+      "frame": 97,
+      "seconds": 4.0417,
+      "verticalFovDeg": 21.37,
+      "forelegLastSection": 1006,
+      "wingDeg": -0.219,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.298
+    },
+    {
+      "frame": 98,
+      "seconds": 4.0833,
+      "verticalFovDeg": 21.45,
+      "forelegLastSection": 1009,
+      "wingDeg": -0.207,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.125
+    },
+    {
+      "frame": 99,
+      "seconds": 4.125,
+      "verticalFovDeg": 21.52,
+      "forelegLastSection": 1013,
+      "wingDeg": -0.191,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.951
+    },
+    {
+      "frame": 100,
+      "seconds": 4.1667,
+      "verticalFovDeg": 21.59,
+      "forelegLastSection": 1016,
+      "wingDeg": -0.171,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.782
+    },
+    {
+      "frame": 101,
+      "seconds": 4.2083,
+      "verticalFovDeg": 21.65,
+      "forelegLastSection": 1019,
+      "wingDeg": -0.149,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.625
+    },
+    {
+      "frame": 102,
+      "seconds": 4.25,
+      "verticalFovDeg": 21.71,
+      "forelegLastSection": 1023,
+      "wingDeg": -0.126,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.484
+    },
+    {
+      "frame": 103,
+      "seconds": 4.2917,
+      "verticalFovDeg": 21.76,
+      "forelegLastSection": 1027,
+      "wingDeg": -0.102,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.364
+    },
+    {
+      "frame": 104,
+      "seconds": 4.3333,
+      "verticalFovDeg": 21.81,
+      "forelegLastSection": 1030,
+      "wingDeg": -0.077,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.267
+    },
+    {
+      "frame": 105,
+      "seconds": 4.375,
+      "verticalFovDeg": 21.84,
+      "forelegLastSection": 1034,
+      "wingDeg": -0.053,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.198
+    },
+    {
+      "frame": 106,
+      "seconds": 4.4167,
+      "verticalFovDeg": 21.87,
+      "forelegLastSection": 1038,
+      "wingDeg": -0.033,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.162
+    },
+    {
+      "frame": 107,
+      "seconds": 4.4583,
+      "verticalFovDeg": 21.88,
+      "forelegLastSection": 1043,
+      "wingDeg": -0.016,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.161
+    },
+    {
+      "frame": 108,
+      "seconds": 4.5,
+      "verticalFovDeg": 56.29,
+      "forelegLastSection": 1047,
+      "wingDeg": -0.005,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.196
+    },
+    {
+      "frame": 109,
+      "seconds": 4.5417,
+      "verticalFovDeg": 56.52,
+      "forelegLastSection": 1052,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.269
+    },
+    {
+      "frame": 110,
+      "seconds": 4.5833,
+      "verticalFovDeg": 56.76,
+      "forelegLastSection": 1056,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.378
+    },
+    {
+      "frame": 111,
+      "seconds": 4.625,
+      "verticalFovDeg": 57.01,
+      "forelegLastSection": 1061,
+      "wingDeg": -0.01,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.522
+    },
+    {
+      "frame": 112,
+      "seconds": 4.6667,
+      "verticalFovDeg": 57.26,
+      "forelegLastSection": 1066,
+      "wingDeg": -0.024,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.697
+    },
+    {
+      "frame": 113,
+      "seconds": 4.7083,
+      "verticalFovDeg": 57.52,
+      "forelegLastSection": 1071,
+      "wingDeg": -0.045,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 68.897
+    },
+    {
+      "frame": 114,
+      "seconds": 4.75,
+      "verticalFovDeg": 57.78,
+      "forelegLastSection": 1076,
+      "wingDeg": -0.069,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.115
+    },
+    {
+      "frame": 115,
+      "seconds": 4.7917,
+      "verticalFovDeg": 58.05,
+      "forelegLastSection": 1081,
+      "wingDeg": -0.097,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.345
+    },
+    {
+      "frame": 116,
+      "seconds": 4.8333,
+      "verticalFovDeg": 58.32,
+      "forelegLastSection": 1086,
+      "wingDeg": -0.126,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.588
+    },
+    {
+      "frame": 117,
+      "seconds": 4.875,
+      "verticalFovDeg": 58.59,
+      "forelegLastSection": 1092,
+      "wingDeg": -0.154,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 69.842
+    },
+    {
+      "frame": 118,
+      "seconds": 4.9167,
+      "verticalFovDeg": 58.86,
+      "forelegLastSection": 1097,
+      "wingDeg": -0.18,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.107
+    },
+    {
+      "frame": 119,
+      "seconds": 4.9583,
+      "verticalFovDeg": 59.13,
+      "forelegLastSection": 1103,
+      "wingDeg": -0.201,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.381
+    },
+    {
+      "frame": 120,
+      "seconds": 5.0,
+      "verticalFovDeg": 59.4,
+      "forelegLastSection": 1109,
+      "wingDeg": -0.217,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.664
+    },
+    {
+      "frame": 121,
+      "seconds": 5.0417,
+      "verticalFovDeg": 59.67,
+      "forelegLastSection": 1114,
+      "wingDeg": -0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 70.986
+    },
+    {
+      "frame": 122,
+      "seconds": 5.0833,
+      "verticalFovDeg": 59.94,
+      "forelegLastSection": 1120,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.376
+    },
+    {
+      "frame": 123,
+      "seconds": 5.125,
+      "verticalFovDeg": 60.21,
+      "forelegLastSection": 1126,
+      "wingDeg": -0.224,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 71.83
+    },
+    {
+      "frame": 124,
+      "seconds": 5.1667,
+      "verticalFovDeg": 60.47,
+      "forelegLastSection": 1132,
+      "wingDeg": -0.212,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.346
+    },
+    {
+      "frame": 125,
+      "seconds": 5.2083,
+      "verticalFovDeg": 60.73,
+      "forelegLastSection": 1138,
+      "wingDeg": -0.194,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 72.917
+    },
+    {
+      "frame": 126,
+      "seconds": 5.25,
+      "verticalFovDeg": 60.98,
+      "forelegLastSection": 1144,
+      "wingDeg": -0.172,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 73.542
+    },
+    {
+      "frame": 127,
+      "seconds": 5.2917,
+      "verticalFovDeg": 61.22,
+      "forelegLastSection": 1150,
+      "wingDeg": -0.146,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 74.214
+    },
+    {
+      "frame": 128,
+      "seconds": 5.3333,
+      "verticalFovDeg": 61.46,
+      "forelegLastSection": 1156,
+      "wingDeg": -0.119,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 74.93
+    },
+    {
+      "frame": 129,
+      "seconds": 5.375,
+      "verticalFovDeg": 61.69,
+      "forelegLastSection": 1162,
+      "wingDeg": -0.092,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 75.685
+    },
+    {
+      "frame": 130,
+      "seconds": 5.4167,
+      "verticalFovDeg": 61.92,
+      "forelegLastSection": 1168,
+      "wingDeg": -0.066,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 76.473
+    },
+    {
+      "frame": 131,
+      "seconds": 5.4583,
+      "verticalFovDeg": 62.13,
+      "forelegLastSection": 1174,
+      "wingDeg": -0.044,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 77.292
+    },
+    {
+      "frame": 132,
+      "seconds": 5.5,
+      "verticalFovDeg": 62.34,
+      "forelegLastSection": 1180,
+      "wingDeg": -0.025,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 78.135
+    },
+    {
+      "frame": 133,
+      "seconds": 5.5417,
+      "verticalFovDeg": 62.54,
+      "forelegLastSection": 1186,
+      "wingDeg": -0.011,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 78.997
+    },
+    {
+      "frame": 134,
+      "seconds": 5.5833,
+      "verticalFovDeg": 62.73,
+      "forelegLastSection": 1191,
+      "wingDeg": -0.003,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 79.876
+    },
+    {
+      "frame": 135,
+      "seconds": 5.625,
+      "verticalFovDeg": 62.9,
+      "forelegLastSection": 1197,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 80.765
+    },
+    {
+      "frame": 136,
+      "seconds": 5.6667,
+      "verticalFovDeg": 63.07,
+      "forelegLastSection": 1203,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 81.668
+    },
+    {
+      "frame": 137,
+      "seconds": 5.7083,
+      "verticalFovDeg": 63.24,
+      "forelegLastSection": 1209,
+      "wingDeg": -0.01,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 82.59
+    },
+    {
+      "frame": 138,
+      "seconds": 5.75,
+      "verticalFovDeg": 63.39,
+      "forelegLastSection": 1215,
+      "wingDeg": -0.021,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 83.528
+    },
+    {
+      "frame": 139,
+      "seconds": 5.7917,
+      "verticalFovDeg": 63.54,
+      "forelegLastSection": 1221,
+      "wingDeg": -0.037,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 84.479
+    },
+    {
+      "frame": 140,
+      "seconds": 5.8333,
+      "verticalFovDeg": 63.68,
+      "forelegLastSection": 1227,
+      "wingDeg": -0.056,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 85.443
+    },
+    {
+      "frame": 141,
+      "seconds": 5.875,
+      "verticalFovDeg": 63.81,
+      "forelegLastSection": 1232,
+      "wingDeg": -0.078,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 86.419
+    },
+    {
+      "frame": 142,
+      "seconds": 5.9167,
+      "verticalFovDeg": 63.93,
+      "forelegLastSection": 1238,
+      "wingDeg": -0.1,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 87.403
+    },
+    {
+      "frame": 143,
+      "seconds": 5.9583,
+      "verticalFovDeg": 64.05,
+      "forelegLastSection": 1243,
+      "wingDeg": -0.124,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 88.396
+    },
+    {
+      "frame": 144,
+      "seconds": 6.0,
+      "verticalFovDeg": 64.16,
+      "forelegLastSection": 1247,
+      "wingDeg": -0.146,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 89.395
+    },
+    {
+      "frame": 145,
+      "seconds": 6.0417,
+      "verticalFovDeg": 64.26,
+      "forelegLastSection": 1250,
+      "wingDeg": -0.167,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 90.4
+    },
+    {
+      "frame": 146,
+      "seconds": 6.0833,
+      "verticalFovDeg": 64.35,
+      "forelegLastSection": 1252,
+      "wingDeg": -0.187,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 91.409
+    },
+    {
+      "frame": 147,
+      "seconds": 6.125,
+      "verticalFovDeg": 64.43,
+      "forelegLastSection": 1253,
+      "wingDeg": -0.203,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 92.421
+    },
+    {
+      "frame": 148,
+      "seconds": 6.1667,
+      "verticalFovDeg": 64.5,
+      "forelegLastSection": 1254,
+      "wingDeg": -0.215,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 93.435
+    },
+    {
+      "frame": 149,
+      "seconds": 6.2083,
+      "verticalFovDeg": 64.56,
+      "forelegLastSection": 1254,
+      "wingDeg": -0.224,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 94.45
+    },
+    {
+      "frame": 150,
+      "seconds": 6.25,
+      "verticalFovDeg": 64.62,
+      "forelegLastSection": 1254,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 95.464
+    },
+    {
+      "frame": 151,
+      "seconds": 6.2917,
+      "verticalFovDeg": 64.67,
+      "forelegLastSection": 1253,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 96.477
+    },
+    {
+      "frame": 152,
+      "seconds": 6.3333,
+      "verticalFovDeg": 64.7,
+      "forelegLastSection": 1251,
+      "wingDeg": -0.225,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 97.488
+    },
+    {
+      "frame": 153,
+      "seconds": 6.375,
+      "verticalFovDeg": 64.73,
+      "forelegLastSection": 1250,
+      "wingDeg": -0.217,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 98.515
+    },
+    {
+      "frame": 154,
+      "seconds": 6.4167,
+      "verticalFovDeg": 64.75,
+      "forelegLastSection": 1252,
+      "wingDeg": -0.205,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 99.593
+    },
+    {
+      "frame": 155,
+      "seconds": 6.4583,
+      "verticalFovDeg": 64.76,
+      "forelegLastSection": 1257,
+      "wingDeg": -0.19,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 100.721
+    },
+    {
+      "frame": 156,
+      "seconds": 6.5,
+      "verticalFovDeg": 64.76,
+      "forelegLastSection": 1266,
+      "wingDeg": -0.172,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 101.895
+    },
+    {
+      "frame": 157,
+      "seconds": 6.5417,
+      "verticalFovDeg": 64.75,
+      "forelegLastSection": 1277,
+      "wingDeg": -0.153,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 103.112
+    },
+    {
+      "frame": 158,
+      "seconds": 6.5833,
+      "verticalFovDeg": 64.73,
+      "forelegLastSection": 1291,
+      "wingDeg": -0.132,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 104.371
+    },
+    {
+      "frame": 159,
+      "seconds": 6.625,
+      "verticalFovDeg": 64.7,
+      "forelegLastSection": 1309,
+      "wingDeg": -0.111,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 105.669
+    },
+    {
+      "frame": 160,
+      "seconds": 6.6667,
+      "verticalFovDeg": 64.67,
+      "forelegLastSection": 1332,
+      "wingDeg": -0.09,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 107.003
+    },
+    {
+      "frame": 161,
+      "seconds": 6.7083,
+      "verticalFovDeg": 64.63,
+      "forelegLastSection": 1361,
+      "wingDeg": -0.069,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 108.372
+    },
+    {
+      "frame": 162,
+      "seconds": 6.75,
+      "verticalFovDeg": 64.59,
+      "forelegLastSection": 1392,
+      "wingDeg": -0.051,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 109.773
+    },
+    {
+      "frame": 163,
+      "seconds": 6.7917,
+      "verticalFovDeg": 64.55,
+      "forelegLastSection": 1427,
+      "wingDeg": -0.034,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 111.204
+    },
+    {
+      "frame": 164,
+      "seconds": 6.8333,
+      "verticalFovDeg": 64.5,
+      "forelegLastSection": 1463,
+      "wingDeg": -0.021,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 112.664
+    },
+    {
+      "frame": 165,
+      "seconds": 6.875,
+      "verticalFovDeg": 64.46,
+      "forelegLastSection": 1501,
+      "wingDeg": -0.01,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 114.149
+    },
+    {
+      "frame": 166,
+      "seconds": 6.9167,
+      "verticalFovDeg": 64.41,
+      "forelegLastSection": 1538,
+      "wingDeg": -0.003,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 115.659
+    },
+    {
+      "frame": 167,
+      "seconds": 6.9583,
+      "verticalFovDeg": 64.37,
+      "forelegLastSection": 1575,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 117.191
+    },
+    {
+      "frame": 168,
+      "seconds": 7.0,
+      "verticalFovDeg": 64.31,
+      "forelegLastSection": 1610,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 118.743
+    },
+    {
+      "frame": 169,
+      "seconds": 7.0417,
+      "verticalFovDeg": 64.26,
+      "forelegLastSection": 1644,
+      "wingDeg": -0.005,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 120.315
+    },
+    {
+      "frame": 170,
+      "seconds": 7.0833,
+      "verticalFovDeg": 64.2,
+      "forelegLastSection": 1676,
+      "wingDeg": -0.014,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 121.903
+    },
+    {
+      "frame": 171,
+      "seconds": 7.125,
+      "verticalFovDeg": 64.14,
+      "forelegLastSection": 1704,
+      "wingDeg": -0.025,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 123.506
+    },
+    {
+      "frame": 172,
+      "seconds": 7.1667,
+      "verticalFovDeg": 64.07,
+      "forelegLastSection": 1730,
+      "wingDeg": -0.04,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 125.124
+    },
+    {
+      "frame": 173,
+      "seconds": 7.2083,
+      "verticalFovDeg": 64.01,
+      "forelegLastSection": 1752,
+      "wingDeg": -0.057,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 126.752
+    },
+    {
+      "frame": 174,
+      "seconds": 7.25,
+      "verticalFovDeg": 63.93,
+      "forelegLastSection": 1771,
+      "wingDeg": -0.075,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 128.391
+    },
+    {
+      "frame": 175,
+      "seconds": 7.2917,
+      "verticalFovDeg": 63.86,
+      "forelegLastSection": 1788,
+      "wingDeg": -0.096,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 130.039
+    },
+    {
+      "frame": 176,
+      "seconds": 7.3333,
+      "verticalFovDeg": 63.78,
+      "forelegLastSection": 1802,
+      "wingDeg": -0.117,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 131.708
+    },
+    {
+      "frame": 177,
+      "seconds": 7.375,
+      "verticalFovDeg": 63.71,
+      "forelegLastSection": 1815,
+      "wingDeg": -0.137,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 133.416
+    },
+    {
+      "frame": 178,
+      "seconds": 7.4167,
+      "verticalFovDeg": 63.62,
+      "forelegLastSection": 1824,
+      "wingDeg": -0.157,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 135.16
+    },
+    {
+      "frame": 179,
+      "seconds": 7.4583,
+      "verticalFovDeg": 63.54,
+      "forelegLastSection": 1830,
+      "wingDeg": -0.176,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 136.942
+    },
+    {
+      "frame": 180,
+      "seconds": 7.5,
+      "verticalFovDeg": 63.45,
+      "forelegLastSection": 1834,
+      "wingDeg": -0.193,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 138.76
+    },
+    {
+      "frame": 181,
+      "seconds": 7.5417,
+      "verticalFovDeg": 63.37,
+      "forelegLastSection": 1834,
+      "wingDeg": -0.207,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 140.614
+    },
+    {
+      "frame": 182,
+      "seconds": 7.5833,
+      "verticalFovDeg": 63.28,
+      "forelegLastSection": 1832,
+      "wingDeg": -0.218,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 142.505
+    },
+    {
+      "frame": 183,
+      "seconds": 7.625,
+      "verticalFovDeg": 63.18,
+      "forelegLastSection": 1826,
+      "wingDeg": -0.225,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 144.431
+    },
+    {
+      "frame": 184,
+      "seconds": 7.6667,
+      "verticalFovDeg": 63.09,
+      "forelegLastSection": 1818,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 146.392
+    },
+    {
+      "frame": 185,
+      "seconds": 7.7083,
+      "verticalFovDeg": 63,
+      "forelegLastSection": 1807,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 148.388
+    },
+    {
+      "frame": 186,
+      "seconds": 7.75,
+      "verticalFovDeg": 62.9,
+      "forelegLastSection": 1794,
+      "wingDeg": -0.224,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 150.418
+    },
+    {
+      "frame": 187,
+      "seconds": 7.7917,
+      "verticalFovDeg": 62.8,
+      "forelegLastSection": 1778,
+      "wingDeg": -0.216,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 152.483
+    },
+    {
+      "frame": 188,
+      "seconds": 7.8333,
+      "verticalFovDeg": 62.7,
+      "forelegLastSection": 1760,
+      "wingDeg": -0.205,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 154.581
+    },
+    {
+      "frame": 189,
+      "seconds": 7.875,
+      "verticalFovDeg": 62.61,
+      "forelegLastSection": 1739,
+      "wingDeg": -0.19,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 156.714
+    },
+    {
+      "frame": 190,
+      "seconds": 7.9167,
+      "verticalFovDeg": 62.51,
+      "forelegLastSection": 1715,
+      "wingDeg": -0.173,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 158.879
+    },
+    {
+      "frame": 191,
+      "seconds": 7.9583,
+      "verticalFovDeg": 62.4,
+      "forelegLastSection": 1688,
+      "wingDeg": -0.153,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 161.077
+    },
+    {
+      "frame": 192,
+      "seconds": 8.0,
+      "verticalFovDeg": 62.3,
+      "forelegLastSection": 1659,
+      "wingDeg": -0.132,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 163.308
+    },
+    {
+      "frame": 193,
+      "seconds": 8.0417,
+      "verticalFovDeg": 62.2,
+      "forelegLastSection": 1630,
+      "wingDeg": -0.11,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 165.571
+    },
+    {
+      "frame": 194,
+      "seconds": 8.0833,
+      "verticalFovDeg": 62.1,
+      "forelegLastSection": 1600,
+      "wingDeg": -0.088,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 167.866
+    },
+    {
+      "frame": 195,
+      "seconds": 8.125,
+      "verticalFovDeg": 62,
+      "forelegLastSection": 1571,
+      "wingDeg": -0.067,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 170.192
+    },
+    {
+      "frame": 196,
+      "seconds": 8.1667,
+      "verticalFovDeg": 61.89,
+      "forelegLastSection": 1542,
+      "wingDeg": -0.048,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 172.549
+    },
+    {
+      "frame": 197,
+      "seconds": 8.2083,
+      "verticalFovDeg": 61.79,
+      "forelegLastSection": 1513,
+      "wingDeg": -0.031,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 174.937
+    },
+    {
+      "frame": 198,
+      "seconds": 8.25,
+      "verticalFovDeg": 61.69,
+      "forelegLastSection": 1486,
+      "wingDeg": -0.018,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 177.355
+    },
+    {
+      "frame": 199,
+      "seconds": 8.2917,
+      "verticalFovDeg": 61.58,
+      "forelegLastSection": 1461,
+      "wingDeg": -0.007,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 179.802
+    },
+    {
+      "frame": 200,
+      "seconds": 8.3333,
+      "verticalFovDeg": 61.46,
+      "forelegLastSection": 1439,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 182.279
+    },
+    {
+      "frame": 201,
+      "seconds": 8.375,
+      "verticalFovDeg": 61.32,
+      "forelegLastSection": 1419,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 184.772
+    },
+    {
+      "frame": 202,
+      "seconds": 8.4167,
+      "verticalFovDeg": 61.18,
+      "forelegLastSection": 1401,
+      "wingDeg": -0.003,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 187.287
+    },
+    {
+      "frame": 203,
+      "seconds": 8.4583,
+      "verticalFovDeg": 61.03,
+      "forelegLastSection": 1385,
+      "wingDeg": -0.01,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 189.83
+    },
+    {
+      "frame": 204,
+      "seconds": 8.5,
+      "verticalFovDeg": 60.88,
+      "forelegLastSection": 1368,
+      "wingDeg": -0.022,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 192.406
+    },
+    {
+      "frame": 205,
+      "seconds": 8.5417,
+      "verticalFovDeg": 60.72,
+      "forelegLastSection": 1351,
+      "wingDeg": -0.037,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 195.017
+    },
+    {
+      "frame": 206,
+      "seconds": 8.5833,
+      "verticalFovDeg": 60.57,
+      "forelegLastSection": 1336,
+      "wingDeg": -0.055,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 197.645
+    },
+    {
+      "frame": 207,
+      "seconds": 8.625,
+      "verticalFovDeg": 60.41,
+      "forelegLastSection": 1321,
+      "wingDeg": -0.075,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 200.276
+    },
+    {
+      "frame": 208,
+      "seconds": 8.6667,
+      "verticalFovDeg": 60.26,
+      "forelegLastSection": 1306,
+      "wingDeg": -0.097,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 202.915
+    },
+    {
+      "frame": 209,
+      "seconds": 8.7083,
+      "verticalFovDeg": 60.11,
+      "forelegLastSection": 1291,
+      "wingDeg": -0.12,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 205.566
+    },
+    {
+      "frame": 210,
+      "seconds": 8.75,
+      "verticalFovDeg": 59.97,
+      "forelegLastSection": 1277,
+      "wingDeg": -0.144,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 208.233
+    },
+    {
+      "frame": 211,
+      "seconds": 8.7917,
+      "verticalFovDeg": 59.83,
+      "forelegLastSection": 1263,
+      "wingDeg": -0.166,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 210.918
+    },
+    {
+      "frame": 212,
+      "seconds": 8.8333,
+      "verticalFovDeg": 59.71,
+      "forelegLastSection": 1249,
+      "wingDeg": -0.186,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 213.626
+    },
+    {
+      "frame": 213,
+      "seconds": 8.875,
+      "verticalFovDeg": 59.6,
+      "forelegLastSection": 1235,
+      "wingDeg": -0.203,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 216.359
+    },
+    {
+      "frame": 214,
+      "seconds": 8.9167,
+      "verticalFovDeg": 59.5,
+      "forelegLastSection": 1221,
+      "wingDeg": -0.216,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 219.12
+    },
+    {
+      "frame": 215,
+      "seconds": 8.9583,
+      "verticalFovDeg": 59.43,
+      "forelegLastSection": 1208,
+      "wingDeg": -0.225,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 221.911
+    },
+    {
+      "frame": 216,
+      "seconds": 9.0,
+      "verticalFovDeg": 59.38,
+      "forelegLastSection": 1195,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 224.734
+    },
+    {
+      "frame": 217,
+      "seconds": 9.0417,
+      "verticalFovDeg": 59.35,
+      "forelegLastSection": 1183,
+      "wingDeg": -0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 227.605
+    },
+    {
+      "frame": 218,
+      "seconds": 9.0833,
+      "verticalFovDeg": 59.38,
+      "forelegLastSection": 1172,
+      "wingDeg": -0.219,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 230.533
+    },
+    {
+      "frame": 219,
+      "seconds": 9.125,
+      "verticalFovDeg": 59.54,
+      "forelegLastSection": 1161,
+      "wingDeg": -0.205,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 233.505
+    },
+    {
+      "frame": 220,
+      "seconds": 9.1667,
+      "verticalFovDeg": 59.8,
+      "forelegLastSection": 1151,
+      "wingDeg": -0.185,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 236.513
+    },
+    {
+      "frame": 221,
+      "seconds": 9.2083,
+      "verticalFovDeg": 60.16,
+      "forelegLastSection": 1143,
+      "wingDeg": -0.161,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 239.546
+    },
+    {
+      "frame": 222,
+      "seconds": 9.25,
+      "verticalFovDeg": 60.61,
+      "forelegLastSection": 1136,
+      "wingDeg": -0.133,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 242.594
+    },
+    {
+      "frame": 223,
+      "seconds": 9.2917,
+      "verticalFovDeg": 61.11,
+      "forelegLastSection": 1130,
+      "wingDeg": -0.104,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 245.647
+    },
+    {
+      "frame": 224,
+      "seconds": 9.3333,
+      "verticalFovDeg": 61.65,
+      "forelegLastSection": 1126,
+      "wingDeg": -0.075,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 248.708
+    },
+    {
+      "frame": 225,
+      "seconds": 9.375,
+      "verticalFovDeg": 62.2,
+      "forelegLastSection": 1123,
+      "wingDeg": -0.048,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 251.774
+    },
+    {
+      "frame": 226,
+      "seconds": 9.4167,
+      "verticalFovDeg": 62.74,
+      "forelegLastSection": 1121,
+      "wingDeg": -0.026,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 254.836
+    },
+    {
+      "frame": 227,
+      "seconds": 9.4583,
+      "verticalFovDeg": 63.38,
+      "forelegLastSection": 1121,
+      "wingDeg": -0.01,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 257.885
+    },
+    {
+      "frame": 228,
+      "seconds": 9.5,
+      "verticalFovDeg": 64.15,
+      "forelegLastSection": 1120,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 260.912
+    },
+    {
+      "frame": 229,
+      "seconds": 9.5417,
+      "verticalFovDeg": 65.03,
+      "forelegLastSection": 1121,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 263.91
+    },
+    {
+      "frame": 230,
+      "seconds": 9.5833,
+      "verticalFovDeg": 66.01,
+      "forelegLastSection": 1122,
+      "wingDeg": -0.009,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 266.87
+    },
+    {
+      "frame": 231,
+      "seconds": 9.625,
+      "verticalFovDeg": 67.08,
+      "forelegLastSection": 1122,
+      "wingDeg": -0.024,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 269.784
+    },
+    {
+      "frame": 232,
+      "seconds": 9.6667,
+      "verticalFovDeg": 68.21,
+      "forelegLastSection": 1123,
+      "wingDeg": -0.046,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 272.645
+    },
+    {
+      "frame": 233,
+      "seconds": 9.7083,
+      "verticalFovDeg": 69.39,
+      "forelegLastSection": 1123,
+      "wingDeg": -0.073,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 275.446
+    },
+    {
+      "frame": 234,
+      "seconds": 9.75,
+      "verticalFovDeg": 70.6,
+      "forelegLastSection": 1122,
+      "wingDeg": -0.103,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 278.183
+    },
+    {
+      "frame": 235,
+      "seconds": 9.7917,
+      "verticalFovDeg": 71.82,
+      "forelegLastSection": 1120,
+      "wingDeg": -0.133,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 280.849
+    },
+    {
+      "frame": 236,
+      "seconds": 9.8333,
+      "verticalFovDeg": 73.04,
+      "forelegLastSection": 1117,
+      "wingDeg": -0.162,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 283.441
+    },
+    {
+      "frame": 237,
+      "seconds": 9.875,
+      "verticalFovDeg": 74.24,
+      "forelegLastSection": 1113,
+      "wingDeg": -0.187,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 285.955
+    },
+    {
+      "frame": 238,
+      "seconds": 9.9167,
+      "verticalFovDeg": 75.41,
+      "forelegLastSection": 1108,
+      "wingDeg": -0.207,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 288.386
+    },
+    {
+      "frame": 239,
+      "seconds": 9.9583,
+      "verticalFovDeg": 76.53,
+      "forelegLastSection": 1104,
+      "wingDeg": -0.221,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 290.734
+    },
+    {
+      "frame": 240,
+      "seconds": 10.0,
+      "verticalFovDeg": 77.58,
+      "forelegLastSection": 1099,
+      "wingDeg": -0.228,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 292.995
+    },
+    {
+      "frame": 241,
+      "seconds": 10.0417,
+      "verticalFovDeg": 78.57,
+      "forelegLastSection": 1094,
+      "wingDeg": -0.228,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 295.167
+    },
+    {
+      "frame": 242,
+      "seconds": 10.0833,
+      "verticalFovDeg": 79.48,
+      "forelegLastSection": 1090,
+      "wingDeg": -0.222,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 297.251
+    },
+    {
+      "frame": 243,
+      "seconds": 10.125,
+      "verticalFovDeg": 80.3,
+      "forelegLastSection": 1086,
+      "wingDeg": -0.21,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 299.244
+    },
+    {
+      "frame": 244,
+      "seconds": 10.1667,
+      "verticalFovDeg": 81.03,
+      "forelegLastSection": 1081,
+      "wingDeg": -0.194,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 301.147
+    },
+    {
+      "frame": 245,
+      "seconds": 10.2083,
+      "verticalFovDeg": 81.66,
+      "forelegLastSection": 1077,
+      "wingDeg": -0.174,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 302.958
+    },
+    {
+      "frame": 246,
+      "seconds": 10.25,
+      "verticalFovDeg": 82.19,
+      "forelegLastSection": 1073,
+      "wingDeg": -0.153,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 304.679
+    },
+    {
+      "frame": 247,
+      "seconds": 10.2917,
+      "verticalFovDeg": 82.64,
+      "forelegLastSection": 1069,
+      "wingDeg": -0.13,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 306.334
+    },
+    {
+      "frame": 248,
+      "seconds": 10.3333,
+      "verticalFovDeg": 82.99,
+      "forelegLastSection": 1065,
+      "wingDeg": -0.107,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 307.951
+    },
+    {
+      "frame": 249,
+      "seconds": 10.375,
+      "verticalFovDeg": 83.26,
+      "forelegLastSection": 1061,
+      "wingDeg": -0.084,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 309.532
+    },
+    {
+      "frame": 250,
+      "seconds": 10.4167,
+      "verticalFovDeg": 83.43,
+      "forelegLastSection": 1057,
+      "wingDeg": -0.063,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 311.077
+    },
+    {
+      "frame": 251,
+      "seconds": 10.4583,
+      "verticalFovDeg": 83.5,
+      "forelegLastSection": 1054,
+      "wingDeg": -0.044,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 312.588
+    },
+    {
+      "frame": 252,
+      "seconds": 10.5,
+      "verticalFovDeg": 83.55,
+      "forelegLastSection": 1050,
+      "wingDeg": -0.027,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 314.067
+    },
+    {
+      "frame": 253,
+      "seconds": 10.5417,
+      "verticalFovDeg": 83.6,
+      "forelegLastSection": 1046,
+      "wingDeg": -0.015,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 315.514
+    },
+    {
+      "frame": 254,
+      "seconds": 10.5833,
+      "verticalFovDeg": 83.64,
+      "forelegLastSection": 1043,
+      "wingDeg": -0.006,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 316.932
+    },
+    {
+      "frame": 255,
+      "seconds": 10.625,
+      "verticalFovDeg": 83.69,
+      "forelegLastSection": 1039,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 318.321
+    },
+    {
+      "frame": 256,
+      "seconds": 10.6667,
+      "verticalFovDeg": 83.73,
+      "forelegLastSection": 1036,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 319.683
+    },
+    {
+      "frame": 257,
+      "seconds": 10.7083,
+      "verticalFovDeg": 83.77,
+      "forelegLastSection": 1033,
+      "wingDeg": -0.004,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 321.027
+    },
+    {
+      "frame": 258,
+      "seconds": 10.75,
+      "verticalFovDeg": 83.8,
+      "forelegLastSection": 1030,
+      "wingDeg": -0.011,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 322.394
+    },
+    {
+      "frame": 259,
+      "seconds": 10.7917,
+      "verticalFovDeg": 83.84,
+      "forelegLastSection": 1026,
+      "wingDeg": -0.021,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 323.786
+    },
+    {
+      "frame": 260,
+      "seconds": 10.8333,
+      "verticalFovDeg": 83.88,
+      "forelegLastSection": 1023,
+      "wingDeg": -0.035,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 325.199
+    },
+    {
+      "frame": 261,
+      "seconds": 10.875,
+      "verticalFovDeg": 83.91,
+      "forelegLastSection": 1020,
+      "wingDeg": -0.05,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 326.63
+    },
+    {
+      "frame": 262,
+      "seconds": 10.9167,
+      "verticalFovDeg": 83.94,
+      "forelegLastSection": 1017,
+      "wingDeg": -0.068,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 328.074
+    },
+    {
+      "frame": 263,
+      "seconds": 10.9583,
+      "verticalFovDeg": 83.97,
+      "forelegLastSection": 1015,
+      "wingDeg": -0.087,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 329.528
+    },
+    {
+      "frame": 264,
+      "seconds": 11.0,
+      "verticalFovDeg": 84,
+      "forelegLastSection": 1012,
+      "wingDeg": -0.106,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 330.988
+    },
+    {
+      "frame": 265,
+      "seconds": 11.0417,
+      "verticalFovDeg": 84.03,
+      "forelegLastSection": 1009,
+      "wingDeg": -0.126,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 332.453
+    },
+    {
+      "frame": 266,
+      "seconds": 11.0833,
+      "verticalFovDeg": 84.06,
+      "forelegLastSection": 1006,
+      "wingDeg": -0.144,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 333.918
+    },
+    {
+      "frame": 267,
+      "seconds": 11.125,
+      "verticalFovDeg": 84.08,
+      "forelegLastSection": 1004,
+      "wingDeg": -0.162,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 335.382
+    },
+    {
+      "frame": 268,
+      "seconds": 11.1667,
+      "verticalFovDeg": 84.11,
+      "forelegLastSection": 1002,
+      "wingDeg": -0.178,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 336.842
+    },
+    {
+      "frame": 269,
+      "seconds": 11.2083,
+      "verticalFovDeg": 84.13,
+      "forelegLastSection": 999,
+      "wingDeg": -0.193,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 338.296
+    },
+    {
+      "frame": 270,
+      "seconds": 11.25,
+      "verticalFovDeg": 84.15,
+      "forelegLastSection": 997,
+      "wingDeg": -0.205,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 339.742
+    },
+    {
+      "frame": 271,
+      "seconds": 11.2917,
+      "verticalFovDeg": 84.17,
+      "forelegLastSection": 995,
+      "wingDeg": -0.215,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 341.178
+    },
+    {
+      "frame": 272,
+      "seconds": 11.3333,
+      "verticalFovDeg": 84.19,
+      "forelegLastSection": 993,
+      "wingDeg": -0.222,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 342.602
+    },
+    {
+      "frame": 273,
+      "seconds": 11.375,
+      "verticalFovDeg": 84.21,
+      "forelegLastSection": 991,
+      "wingDeg": -0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 344.013
+    },
+    {
+      "frame": 274,
+      "seconds": 11.4167,
+      "verticalFovDeg": 84.22,
+      "forelegLastSection": 989,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 345.409
+    },
+    {
+      "frame": 275,
+      "seconds": 11.4583,
+      "verticalFovDeg": 84.24,
+      "forelegLastSection": 987,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 346.789
+    },
+    {
+      "frame": 276,
+      "seconds": 11.5,
+      "verticalFovDeg": 84.25,
+      "forelegLastSection": 986,
+      "wingDeg": -0.226,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 348.151
+    },
+    {
+      "frame": 277,
+      "seconds": 11.5417,
+      "verticalFovDeg": 84.27,
+      "forelegLastSection": 984,
+      "wingDeg": -0.222,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 349.494
+    },
+    {
+      "frame": 278,
+      "seconds": 11.5833,
+      "verticalFovDeg": 84.28,
+      "forelegLastSection": 983,
+      "wingDeg": -0.215,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 350.817
+    },
+    {
+      "frame": 279,
+      "seconds": 11.625,
+      "verticalFovDeg": 84.29,
+      "forelegLastSection": 981,
+      "wingDeg": -0.207,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 352.121
+    },
+    {
+      "frame": 280,
+      "seconds": 11.6667,
+      "verticalFovDeg": 84.31,
+      "forelegLastSection": 980,
+      "wingDeg": -0.198,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 353.408
+    },
+    {
+      "frame": 281,
+      "seconds": 11.7083,
+      "verticalFovDeg": 84.32,
+      "forelegLastSection": 979,
+      "wingDeg": -0.187,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 354.677
+    },
+    {
+      "frame": 282,
+      "seconds": 11.75,
+      "verticalFovDeg": 84.33,
+      "forelegLastSection": 978,
+      "wingDeg": -0.175,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 355.93
+    },
+    {
+      "frame": 283,
+      "seconds": 11.7917,
+      "verticalFovDeg": 84.33,
+      "forelegLastSection": 977,
+      "wingDeg": -0.163,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 357.167
+    },
+    {
+      "frame": 284,
+      "seconds": 11.8333,
+      "verticalFovDeg": 84.34,
+      "forelegLastSection": 976,
+      "wingDeg": -0.15,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 358.388
+    },
+    {
+      "frame": 285,
+      "seconds": 11.875,
+      "verticalFovDeg": 84.35,
+      "forelegLastSection": 975,
+      "wingDeg": -0.137,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 359.595
+    },
+    {
+      "frame": 286,
+      "seconds": 11.9167,
+      "verticalFovDeg": 84.36,
+      "forelegLastSection": 974,
+      "wingDeg": -0.123,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 360.787
+    },
+    {
+      "frame": 287,
+      "seconds": 11.9583,
+      "verticalFovDeg": 84.37,
+      "forelegLastSection": 973,
+      "wingDeg": -0.11,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 361.965
+    },
+    {
+      "frame": 288,
+      "seconds": 12.0,
+      "verticalFovDeg": 84.37,
+      "forelegLastSection": 972,
+      "wingDeg": -0.097,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 363.131
+    },
+    {
+      "frame": 289,
+      "seconds": 12.0417,
+      "verticalFovDeg": 84.38,
+      "forelegLastSection": 971,
+      "wingDeg": -0.084,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 364.284
+    },
+    {
+      "frame": 290,
+      "seconds": 12.0833,
+      "verticalFovDeg": 84.38,
+      "forelegLastSection": 970,
+      "wingDeg": -0.072,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 365.427
+    },
+    {
+      "frame": 291,
+      "seconds": 12.125,
+      "verticalFovDeg": 84.39,
+      "forelegLastSection": 969,
+      "wingDeg": -0.061,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 366.558
+    },
+    {
+      "frame": 292,
+      "seconds": 12.1667,
+      "verticalFovDeg": 84.39,
+      "forelegLastSection": 968,
+      "wingDeg": -0.05,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 367.68
+    },
+    {
+      "frame": 293,
+      "seconds": 12.2083,
+      "verticalFovDeg": 84.39,
+      "forelegLastSection": 967,
+      "wingDeg": -0.041,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 368.794
+    },
+    {
+      "frame": 294,
+      "seconds": 12.25,
+      "verticalFovDeg": 84.4,
+      "forelegLastSection": 966,
+      "wingDeg": -0.032,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 369.899
+    },
+    {
+      "frame": 295,
+      "seconds": 12.2917,
+      "verticalFovDeg": 84.4,
+      "forelegLastSection": 965,
+      "wingDeg": -0.024,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 370.997
+    },
+    {
+      "frame": 296,
+      "seconds": 12.3333,
+      "verticalFovDeg": 84.4,
+      "forelegLastSection": 964,
+      "wingDeg": -0.017,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 372.102
+    },
+    {
+      "frame": 297,
+      "seconds": 12.375,
+      "verticalFovDeg": 84.41,
+      "forelegLastSection": 963,
+      "wingDeg": -0.011,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 373.224
+    },
+    {
+      "frame": 298,
+      "seconds": 12.4167,
+      "verticalFovDeg": 84.41,
+      "forelegLastSection": 962,
+      "wingDeg": -0.007,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 374.363
+    },
+    {
+      "frame": 299,
+      "seconds": 12.4583,
+      "verticalFovDeg": 84.41,
+      "forelegLastSection": 961,
+      "wingDeg": -0.003,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 375.519
+    },
+    {
+      "frame": 300,
+      "seconds": 12.5,
+      "verticalFovDeg": 84.41,
+      "forelegLastSection": 961,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 376.693
+    },
+    {
+      "frame": 301,
+      "seconds": 12.5417,
+      "verticalFovDeg": 84.41,
+      "forelegLastSection": 960,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 377.887
+    },
+    {
+      "frame": 302,
+      "seconds": 12.5833,
+      "verticalFovDeg": 84.41,
+      "forelegLastSection": 959,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 379.1
+    },
+    {
+      "frame": 303,
+      "seconds": 12.625,
+      "verticalFovDeg": 84.4,
+      "forelegLastSection": 958,
+      "wingDeg": -0.001,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 380.334
+    },
+    {
+      "frame": 304,
+      "seconds": 12.6667,
+      "verticalFovDeg": 84.37,
+      "forelegLastSection": 957,
+      "wingDeg": -0.004,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 381.59
+    },
+    {
+      "frame": 305,
+      "seconds": 12.7083,
+      "verticalFovDeg": 84.33,
+      "forelegLastSection": 956,
+      "wingDeg": -0.007,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 382.868
+    },
+    {
+      "frame": 306,
+      "seconds": 12.75,
+      "verticalFovDeg": 84.26,
+      "forelegLastSection": 955,
+      "wingDeg": -0.012,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 384.171
+    },
+    {
+      "frame": 307,
+      "seconds": 12.7917,
+      "verticalFovDeg": 84.17,
+      "forelegLastSection": 954,
+      "wingDeg": -0.017,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 385.5
+    },
+    {
+      "frame": 308,
+      "seconds": 12.8333,
+      "verticalFovDeg": 84.07,
+      "forelegLastSection": 953,
+      "wingDeg": -0.024,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 386.855
+    },
+    {
+      "frame": 309,
+      "seconds": 12.875,
+      "verticalFovDeg": 83.95,
+      "forelegLastSection": 953,
+      "wingDeg": -0.031,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 388.239
+    },
+    {
+      "frame": 310,
+      "seconds": 12.9167,
+      "verticalFovDeg": 83.81,
+      "forelegLastSection": 952,
+      "wingDeg": -0.039,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 389.652
+    },
+    {
+      "frame": 311,
+      "seconds": 12.9583,
+      "verticalFovDeg": 83.66,
+      "forelegLastSection": 951,
+      "wingDeg": -0.048,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 391.052
+    },
+    {
+      "frame": 312,
+      "seconds": 13.0,
+      "verticalFovDeg": 83.51,
+      "forelegLastSection": 950,
+      "wingDeg": -0.057,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 392.417
+    },
+    {
+      "frame": 313,
+      "seconds": 13.0417,
+      "verticalFovDeg": 83.36,
+      "forelegLastSection": 949,
+      "wingDeg": -0.066,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 393.751
+    },
+    {
+      "frame": 314,
+      "seconds": 13.0833,
+      "verticalFovDeg": 83.2,
+      "forelegLastSection": 948,
+      "wingDeg": -0.076,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 395.057
+    },
+    {
+      "frame": 315,
+      "seconds": 13.125,
+      "verticalFovDeg": 83.05,
+      "forelegLastSection": 948,
+      "wingDeg": -0.085,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 396.337
+    },
+    {
+      "frame": 316,
+      "seconds": 13.1667,
+      "verticalFovDeg": 82.89,
+      "forelegLastSection": 947,
+      "wingDeg": -0.094,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 397.58
+    },
+    {
+      "frame": 317,
+      "seconds": 13.2083,
+      "verticalFovDeg": 82.73,
+      "forelegLastSection": 946,
+      "wingDeg": -0.103,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 398.789
+    },
+    {
+      "frame": 318,
+      "seconds": 13.25,
+      "verticalFovDeg": 82.57,
+      "forelegLastSection": 946,
+      "wingDeg": -0.112,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 399.972
+    },
+    {
+      "frame": 319,
+      "seconds": 13.2917,
+      "verticalFovDeg": 82.41,
+      "forelegLastSection": 945,
+      "wingDeg": -0.121,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 401.133
+    },
+    {
+      "frame": 320,
+      "seconds": 13.3333,
+      "verticalFovDeg": 82.25,
+      "forelegLastSection": 944,
+      "wingDeg": -0.13,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 402.279
+    },
+    {
+      "frame": 321,
+      "seconds": 13.375,
+      "verticalFovDeg": 82.08,
+      "forelegLastSection": 944,
+      "wingDeg": -0.138,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 403.417
+    },
+    {
+      "frame": 322,
+      "seconds": 13.4167,
+      "verticalFovDeg": 81.92,
+      "forelegLastSection": 943,
+      "wingDeg": -0.147,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 404.551
+    },
+    {
+      "frame": 323,
+      "seconds": 13.4583,
+      "verticalFovDeg": 81.75,
+      "forelegLastSection": 942,
+      "wingDeg": -0.155,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 405.687
+    },
+    {
+      "frame": 324,
+      "seconds": 13.5,
+      "verticalFovDeg": 81.58,
+      "forelegLastSection": 942,
+      "wingDeg": -0.164,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 406.832
+    },
+    {
+      "frame": 325,
+      "seconds": 13.5417,
+      "verticalFovDeg": 81.41,
+      "forelegLastSection": 941,
+      "wingDeg": -0.172,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 407.99
+    },
+    {
+      "frame": 326,
+      "seconds": 13.5833,
+      "verticalFovDeg": 81.24,
+      "forelegLastSection": 941,
+      "wingDeg": -0.18,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 409.167
+    },
+    {
+      "frame": 327,
+      "seconds": 13.625,
+      "verticalFovDeg": 81.07,
+      "forelegLastSection": 940,
+      "wingDeg": -0.187,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 410.368
+    },
+    {
+      "frame": 328,
+      "seconds": 13.6667,
+      "verticalFovDeg": 80.89,
+      "forelegLastSection": 939,
+      "wingDeg": -0.195,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 411.598
+    },
+    {
+      "frame": 329,
+      "seconds": 13.7083,
+      "verticalFovDeg": 80.71,
+      "forelegLastSection": 939,
+      "wingDeg": -0.202,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 412.861
+    },
+    {
+      "frame": 330,
+      "seconds": 13.75,
+      "verticalFovDeg": 80.53,
+      "forelegLastSection": 938,
+      "wingDeg": -0.208,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 414.162
+    },
+    {
+      "frame": 331,
+      "seconds": 13.7917,
+      "verticalFovDeg": 80.34,
+      "forelegLastSection": 938,
+      "wingDeg": -0.214,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 415.504
+    },
+    {
+      "frame": 332,
+      "seconds": 13.8333,
+      "verticalFovDeg": 80.16,
+      "forelegLastSection": 937,
+      "wingDeg": -0.219,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 416.891
+    },
+    {
+      "frame": 333,
+      "seconds": 13.875,
+      "verticalFovDeg": 79.98,
+      "forelegLastSection": 937,
+      "wingDeg": -0.223,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 418.327
+    },
+    {
+      "frame": 334,
+      "seconds": 13.9167,
+      "verticalFovDeg": 79.8,
+      "forelegLastSection": 936,
+      "wingDeg": -0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 419.814
+    },
+    {
+      "frame": 335,
+      "seconds": 13.9583,
+      "verticalFovDeg": 79.63,
+      "forelegLastSection": 936,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 421.354
+    },
+    {
+      "frame": 336,
+      "seconds": 14.0,
+      "verticalFovDeg": 79.47,
+      "forelegLastSection": 936,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 422.95
+    },
+    {
+      "frame": 337,
+      "seconds": 14.0417,
+      "verticalFovDeg": 79.33,
+      "forelegLastSection": 935,
+      "wingDeg": -0.228,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 424.602
+    },
+    {
+      "frame": 338,
+      "seconds": 14.0833,
+      "verticalFovDeg": 79.21,
+      "forelegLastSection": 933,
+      "wingDeg": -0.224,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 426.311
+    },
+    {
+      "frame": 339,
+      "seconds": 14.125,
+      "verticalFovDeg": 79.11,
+      "forelegLastSection": 932,
+      "wingDeg": -0.219,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 428.076
+    },
+    {
+      "frame": 340,
+      "seconds": 14.1667,
+      "verticalFovDeg": 79.06,
+      "forelegLastSection": 930,
+      "wingDeg": -0.209,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 430.151
+    },
+    {
+      "frame": 341,
+      "seconds": 14.2083,
+      "verticalFovDeg": 79.04,
+      "forelegLastSection": 927,
+      "wingDeg": -0.194,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 432.641
+    },
+    {
+      "frame": 342,
+      "seconds": 14.25,
+      "verticalFovDeg": 79.02,
+      "forelegLastSection": 924,
+      "wingDeg": -0.172,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 435.331
+    },
+    {
+      "frame": 343,
+      "seconds": 14.2917,
+      "verticalFovDeg": 79.01,
+      "forelegLastSection": 922,
+      "wingDeg": -0.146,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 438.019
+    },
+    {
+      "frame": 344,
+      "seconds": 14.3333,
+      "verticalFovDeg": 79,
+      "forelegLastSection": 921,
+      "wingDeg": -0.119,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 440.535
+    },
+    {
+      "frame": 345,
+      "seconds": 14.375,
+      "verticalFovDeg": 78.99,
+      "forelegLastSection": 921,
+      "wingDeg": -0.093,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 442.637
+    },
+    {
+      "frame": 346,
+      "seconds": 14.4167,
+      "verticalFovDeg": 78.98,
+      "forelegLastSection": 921,
+      "wingDeg": -0.071,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 444.183
+    },
+    {
+      "frame": 347,
+      "seconds": 14.4583,
+      "verticalFovDeg": 78.97,
+      "forelegLastSection": 922,
+      "wingDeg": -0.05,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 445.34
+    },
+    {
+      "frame": 348,
+      "seconds": 14.5,
+      "verticalFovDeg": 78.97,
+      "forelegLastSection": 923,
+      "wingDeg": -0.032,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 446.514
+    },
+    {
+      "frame": 349,
+      "seconds": 14.5417,
+      "verticalFovDeg": 78.96,
+      "forelegLastSection": 924,
+      "wingDeg": -0.018,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 447.556
+    },
+    {
+      "frame": 350,
+      "seconds": 14.5833,
+      "verticalFovDeg": 78.96,
+      "forelegLastSection": 925,
+      "wingDeg": -0.008,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 448.669
+    },
+    {
+      "frame": 351,
+      "seconds": 14.625,
+      "verticalFovDeg": 78.95,
+      "forelegLastSection": 926,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 449.885
+    },
+    {
+      "frame": 352,
+      "seconds": 14.6667,
+      "verticalFovDeg": 78.95,
+      "forelegLastSection": 928,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 451.127
+    },
+    {
+      "frame": 353,
+      "seconds": 14.7083,
+      "verticalFovDeg": 78.95,
+      "forelegLastSection": 929,
+      "wingDeg": -0.003,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 452.47
+    },
+    {
+      "frame": 354,
+      "seconds": 14.75,
+      "verticalFovDeg": 78.94,
+      "forelegLastSection": 931,
+      "wingDeg": -0.01,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 453.83
+    },
+    {
+      "frame": 355,
+      "seconds": 14.7917,
+      "verticalFovDeg": 78.94,
+      "forelegLastSection": 933,
+      "wingDeg": -0.021,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 455.175
+    },
+    {
+      "frame": 356,
+      "seconds": 14.8333,
+      "verticalFovDeg": 78.94,
+      "forelegLastSection": 935,
+      "wingDeg": -0.035,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 456.535
+    },
+    {
+      "frame": 357,
+      "seconds": 14.875,
+      "verticalFovDeg": 78.93,
+      "forelegLastSection": 937,
+      "wingDeg": -0.052,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 457.893
+    },
+    {
+      "frame": 358,
+      "seconds": 14.9167,
+      "verticalFovDeg": 78.93,
+      "forelegLastSection": 939,
+      "wingDeg": -0.071,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 459.267
+    },
+    {
+      "frame": 359,
+      "seconds": 14.9583,
+      "verticalFovDeg": 78.93,
+      "forelegLastSection": 941,
+      "wingDeg": -0.092,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 460.679
+    },
+    {
+      "frame": 360,
+      "seconds": 15.0,
+      "verticalFovDeg": 78.92,
+      "forelegLastSection": 943,
+      "wingDeg": -0.113,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 462.132
+    },
+    {
+      "frame": 361,
+      "seconds": 15.0417,
+      "verticalFovDeg": 78.92,
+      "forelegLastSection": 945,
+      "wingDeg": -0.135,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 463.636
+    },
+    {
+      "frame": 362,
+      "seconds": 15.0833,
+      "verticalFovDeg": 78.91,
+      "forelegLastSection": 947,
+      "wingDeg": -0.155,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 465.199
+    },
+    {
+      "frame": 363,
+      "seconds": 15.125,
+      "verticalFovDeg": 78.91,
+      "forelegLastSection": 949,
+      "wingDeg": -0.174,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 466.817
+    },
+    {
+      "frame": 364,
+      "seconds": 15.1667,
+      "verticalFovDeg": 78.9,
+      "forelegLastSection": 951,
+      "wingDeg": -0.191,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 468.489
+    },
+    {
+      "frame": 365,
+      "seconds": 15.2083,
+      "verticalFovDeg": 78.89,
+      "forelegLastSection": 953,
+      "wingDeg": -0.205,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 470.212
+    },
+    {
+      "frame": 366,
+      "seconds": 15.25,
+      "verticalFovDeg": 78.89,
+      "forelegLastSection": 955,
+      "wingDeg": -0.217,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 471.981
+    },
+    {
+      "frame": 367,
+      "seconds": 15.2917,
+      "verticalFovDeg": 78.88,
+      "forelegLastSection": 956,
+      "wingDeg": -0.225,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 473.797
+    },
+    {
+      "frame": 368,
+      "seconds": 15.3333,
+      "verticalFovDeg": 78.87,
+      "forelegLastSection": 958,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 475.659
+    },
+    {
+      "frame": 369,
+      "seconds": 15.375,
+      "verticalFovDeg": 78.86,
+      "forelegLastSection": 960,
+      "wingDeg": -0.229,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 477.566
+    },
+    {
+      "frame": 370,
+      "seconds": 15.4167,
+      "verticalFovDeg": 78.85,
+      "forelegLastSection": 961,
+      "wingDeg": -0.225,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 479.518
+    },
+    {
+      "frame": 371,
+      "seconds": 15.4583,
+      "verticalFovDeg": 78.83,
+      "forelegLastSection": 962,
+      "wingDeg": -0.218,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 481.513
+    },
+    {
+      "frame": 372,
+      "seconds": 15.5,
+      "verticalFovDeg": 78.81,
+      "forelegLastSection": 963,
+      "wingDeg": -0.207,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 483.549
+    },
+    {
+      "frame": 373,
+      "seconds": 15.5417,
+      "verticalFovDeg": 78.77,
+      "forelegLastSection": 964,
+      "wingDeg": -0.192,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 485.619
+    },
+    {
+      "frame": 374,
+      "seconds": 15.5833,
+      "verticalFovDeg": 78.72,
+      "forelegLastSection": 965,
+      "wingDeg": -0.176,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 487.718
+    },
+    {
+      "frame": 375,
+      "seconds": 15.625,
+      "verticalFovDeg": 78.67,
+      "forelegLastSection": 965,
+      "wingDeg": -0.156,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 489.839
+    },
+    {
+      "frame": 376,
+      "seconds": 15.6667,
+      "verticalFovDeg": 78.6,
+      "forelegLastSection": 966,
+      "wingDeg": -0.136,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 492.001
+    },
+    {
+      "frame": 377,
+      "seconds": 15.7083,
+      "verticalFovDeg": 78.52,
+      "forelegLastSection": 966,
+      "wingDeg": -0.114,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 494.218
+    },
+    {
+      "frame": 378,
+      "seconds": 15.75,
+      "verticalFovDeg": 78.44,
+      "forelegLastSection": 965,
+      "wingDeg": -0.093,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 496.49
+    },
+    {
+      "frame": 379,
+      "seconds": 15.7917,
+      "verticalFovDeg": 78.34,
+      "forelegLastSection": 965,
+      "wingDeg": -0.072,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 498.822
+    },
+    {
+      "frame": 380,
+      "seconds": 15.8333,
+      "verticalFovDeg": 78.24,
+      "forelegLastSection": 964,
+      "wingDeg": -0.052,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 501.215
+    },
+    {
+      "frame": 381,
+      "seconds": 15.875,
+      "verticalFovDeg": 78.13,
+      "forelegLastSection": 963,
+      "wingDeg": -0.035,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 503.661
+    },
+    {
+      "frame": 382,
+      "seconds": 15.9167,
+      "verticalFovDeg": 78.01,
+      "forelegLastSection": 962,
+      "wingDeg": -0.02,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 506.143
+    },
+    {
+      "frame": 383,
+      "seconds": 15.9583,
+      "verticalFovDeg": 77.88,
+      "forelegLastSection": 960,
+      "wingDeg": -0.009,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 508.634
+    },
+    {
+      "frame": 384,
+      "seconds": 16.0,
+      "verticalFovDeg": 77.74,
+      "forelegLastSection": 957,
+      "wingDeg": -0.003,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 511.137
+    },
+    {
+      "frame": 385,
+      "seconds": 16.0417,
+      "verticalFovDeg": 77.6,
+      "forelegLastSection": 954,
+      "wingDeg": -0.0,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 513.609
+    },
+    {
+      "frame": 386,
+      "seconds": 16.0833,
+      "verticalFovDeg": 77.45,
+      "forelegLastSection": 950,
+      "wingDeg": -0.002,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 516.021
+    },
+    {
+      "frame": 387,
+      "seconds": 16.125,
+      "verticalFovDeg": 77.29,
+      "forelegLastSection": 946,
+      "wingDeg": -0.009,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 518.336
+    },
+    {
+      "frame": 388,
+      "seconds": 16.1667,
+      "verticalFovDeg": 77.12,
+      "forelegLastSection": 941,
+      "wingDeg": -0.02,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 520.528
+    },
+    {
+      "frame": 389,
+      "seconds": 16.2083,
+      "verticalFovDeg": 76.95,
+      "forelegLastSection": 937,
+      "wingDeg": -0.035,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 522.591
+    },
+    {
+      "frame": 390,
+      "seconds": 16.25,
+      "verticalFovDeg": 76.78,
+      "forelegLastSection": 933,
+      "wingDeg": -0.054,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 524.541
+    },
+    {
+      "frame": 391,
+      "seconds": 16.2917,
+      "verticalFovDeg": 76.59,
+      "forelegLastSection": 930,
+      "wingDeg": -0.077,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 526.394
+    },
+    {
+      "frame": 392,
+      "seconds": 16.3333,
+      "verticalFovDeg": 76.4,
+      "forelegLastSection": 928,
+      "wingDeg": -0.101,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 528.168
+    },
+    {
+      "frame": 393,
+      "seconds": 16.375,
+      "verticalFovDeg": 76.2,
+      "forelegLastSection": 925,
+      "wingDeg": -0.127,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 529.925
+    },
+    {
+      "frame": 394,
+      "seconds": 16.4167,
+      "verticalFovDeg": 76,
+      "forelegLastSection": 923,
+      "wingDeg": -0.152,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 531.677
+    },
+    {
+      "frame": 395,
+      "seconds": 16.4583,
+      "verticalFovDeg": 75.8,
+      "forelegLastSection": 921,
+      "wingDeg": -0.151,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 533.421
+    },
+    {
+      "frame": 396,
+      "seconds": 16.5,
+      "verticalFovDeg": 75.57,
+      "forelegLastSection": 919,
+      "wingDeg": -0.096,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 535.157
+    },
+    {
+      "frame": 397,
+      "seconds": 16.5417,
+      "verticalFovDeg": 75.3,
+      "forelegLastSection": 917,
+      "wingDeg": 0.164,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 536.877
+    },
+    {
+      "frame": 398,
+      "seconds": 16.5833,
+      "verticalFovDeg": 74.99,
+      "forelegLastSection": 915,
+      "wingDeg": -0.108,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 538.611
+    },
+    {
+      "frame": 399,
+      "seconds": 16.625,
+      "verticalFovDeg": 74.65,
+      "forelegLastSection": 913,
+      "wingDeg": 0.628,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 540.288
+    },
+    {
+      "frame": 400,
+      "seconds": 16.6667,
+      "verticalFovDeg": 74.28,
+      "forelegLastSection": 911,
+      "wingDeg": 0.227,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 542.003
+    },
+    {
+      "frame": 401,
+      "seconds": 16.7083,
+      "verticalFovDeg": 73.88,
+      "forelegLastSection": 909,
+      "wingDeg": 1.027,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 543.647
+    },
+    {
+      "frame": 402,
+      "seconds": 16.75,
+      "verticalFovDeg": 73.46,
+      "forelegLastSection": 906,
+      "wingDeg": 0.776,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 545.32
+    },
+    {
+      "frame": 403,
+      "seconds": 16.7917,
+      "verticalFovDeg": 73.01,
+      "forelegLastSection": 904,
+      "wingDeg": 1.397,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 546.93
+    },
+    {
+      "frame": 404,
+      "seconds": 16.8333,
+      "verticalFovDeg": 72.53,
+      "forelegLastSection": 902,
+      "wingDeg": 1.393,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 548.543
+    },
+    {
+      "frame": 405,
+      "seconds": 16.875,
+      "verticalFovDeg": 72.04,
+      "forelegLastSection": 900,
+      "wingDeg": 1.759,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 550.126
+    },
+    {
+      "frame": 406,
+      "seconds": 16.9167,
+      "verticalFovDeg": 71.52,
+      "forelegLastSection": 898,
+      "wingDeg": 1.953,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 551.766
+    },
+    {
+      "frame": 407,
+      "seconds": 16.9583,
+      "verticalFovDeg": 70.99,
+      "forelegLastSection": 896,
+      "wingDeg": 2.101,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 553.456
+    },
+    {
+      "frame": 408,
+      "seconds": 17.0,
+      "verticalFovDeg": 70.45,
+      "forelegLastSection": 894,
+      "wingDeg": 2.367,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 555.181
+    },
+    {
+      "frame": 409,
+      "seconds": 17.0417,
+      "verticalFovDeg": 69.89,
+      "forelegLastSection": 892,
+      "wingDeg": 2.373,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 556.949
+    },
+    {
+      "frame": 410,
+      "seconds": 17.0833,
+      "verticalFovDeg": 69.32,
+      "forelegLastSection": 891,
+      "wingDeg": 2.58,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 558.728
+    },
+    {
+      "frame": 411,
+      "seconds": 17.125,
+      "verticalFovDeg": 68.75,
+      "forelegLastSection": 890,
+      "wingDeg": 2.502,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 560.53
+    },
+    {
+      "frame": 412,
+      "seconds": 17.1667,
+      "verticalFovDeg": 68.16,
+      "forelegLastSection": 890,
+      "wingDeg": 2.601,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 562.324
+    },
+    {
+      "frame": 413,
+      "seconds": 17.2083,
+      "verticalFovDeg": 67.57,
+      "forelegLastSection": 890,
+      "wingDeg": 2.553,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 564.112
+    },
+    {
+      "frame": 414,
+      "seconds": 17.25,
+      "verticalFovDeg": 66.98,
+      "forelegLastSection": 892,
+      "wingDeg": 2.586,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 565.87
+    },
+    {
+      "frame": 415,
+      "seconds": 17.2917,
+      "verticalFovDeg": 66.38,
+      "forelegLastSection": 894,
+      "wingDeg": 2.58,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 567.59
+    },
+    {
+      "frame": 416,
+      "seconds": 17.3333,
+      "verticalFovDeg": 65.79,
+      "forelegLastSection": 897,
+      "wingDeg": 2.56,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 569.257
+    },
+    {
+      "frame": 417,
+      "seconds": 17.375,
+      "verticalFovDeg": 65.2,
+      "forelegLastSection": 901,
+      "wingDeg": 2.574,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 570.855
+    },
+    {
+      "frame": 418,
+      "seconds": 17.4167,
+      "verticalFovDeg": 64.61,
+      "forelegLastSection": 907,
+      "wingDeg": 2.529,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 572.374
+    },
+    {
+      "frame": 419,
+      "seconds": 17.4583,
+      "verticalFovDeg": 64.02,
+      "forelegLastSection": 914,
+      "wingDeg": 2.538,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 573.816
+    },
+    {
+      "frame": 420,
+      "seconds": 17.5,
+      "verticalFovDeg": 63.45,
+      "forelegLastSection": 921,
+      "wingDeg": 2.492,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 575.238
+    },
+    {
+      "frame": 421,
+      "seconds": 17.5417,
+      "verticalFovDeg": 62.88,
+      "forelegLastSection": 929,
+      "wingDeg": 2.486,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 576.63
+    },
+    {
+      "frame": 422,
+      "seconds": 17.5833,
+      "verticalFovDeg": 62.33,
+      "forelegLastSection": 936,
+      "wingDeg": 2.451,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 577.988
+    },
+    {
+      "frame": 423,
+      "seconds": 17.625,
+      "verticalFovDeg": 61.79,
+      "forelegLastSection": 943,
+      "wingDeg": 2.431,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 579.302
+    },
+    {
+      "frame": 424,
+      "seconds": 17.6667,
+      "verticalFovDeg": 61.27,
+      "forelegLastSection": 950,
+      "wingDeg": 2.41,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.564
+    },
+    {
+      "frame": 425,
+      "seconds": 17.7083,
+      "verticalFovDeg": 60.76,
+      "forelegLastSection": 956,
+      "wingDeg": 2.385,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.766
+    },
+    {
+      "frame": 426,
+      "seconds": 17.75,
+      "verticalFovDeg": 60.27,
+      "forelegLastSection": 962,
+      "wingDeg": 2.375,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 582.897
+    },
+    {
+      "frame": 427,
+      "seconds": 17.7917,
+      "verticalFovDeg": 59.8,
+      "forelegLastSection": 968,
+      "wingDeg": 2.356,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 583.951
+    },
+    {
+      "frame": 428,
+      "seconds": 17.8333,
+      "verticalFovDeg": 59.35,
+      "forelegLastSection": 972,
+      "wingDeg": 2.355,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 584.917
+    },
+    {
+      "frame": 429,
+      "seconds": 17.875,
+      "verticalFovDeg": 58.93,
+      "forelegLastSection": 977,
+      "wingDeg": 2.347,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 585.785
+    },
+    {
+      "frame": 430,
+      "seconds": 17.9167,
+      "verticalFovDeg": 58.54,
+      "forelegLastSection": 981,
+      "wingDeg": 2.353,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 586.545
+    },
+    {
+      "frame": 431,
+      "seconds": 17.9583,
+      "verticalFovDeg": 58.17,
+      "forelegLastSection": 986,
+      "wingDeg": 2.359,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.139
+    },
+    {
+      "frame": 432,
+      "seconds": 18.0,
+      "verticalFovDeg": 57.84,
+      "forelegLastSection": 995,
+      "wingDeg": 2.372,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.554
+    },
+    {
+      "frame": 433,
+      "seconds": 18.0417,
+      "verticalFovDeg": 57.53,
+      "forelegLastSection": 1006,
+      "wingDeg": 2.389,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.811
+    },
+    {
+      "frame": 434,
+      "seconds": 18.0833,
+      "verticalFovDeg": 57.26,
+      "forelegLastSection": 1019,
+      "wingDeg": 2.408,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.932
+    },
+    {
+      "frame": 435,
+      "seconds": 18.125,
+      "verticalFovDeg": 57.03,
+      "forelegLastSection": 1033,
+      "wingDeg": 2.433,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.939
+    },
+    {
+      "frame": 436,
+      "seconds": 18.1667,
+      "verticalFovDeg": 56.84,
+      "forelegLastSection": 1048,
+      "wingDeg": 2.455,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.855
+    },
+    {
+      "frame": 437,
+      "seconds": 18.2083,
+      "verticalFovDeg": 56.69,
+      "forelegLastSection": 1063,
+      "wingDeg": 2.481,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.698
+    },
+    {
+      "frame": 438,
+      "seconds": 18.25,
+      "verticalFovDeg": 56.57,
+      "forelegLastSection": 1076,
+      "wingDeg": 2.504,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.487
+    },
+    {
+      "frame": 439,
+      "seconds": 18.2917,
+      "verticalFovDeg": 56.51,
+      "forelegLastSection": 1088,
+      "wingDeg": 2.527,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 587.237
+    },
+    {
+      "frame": 440,
+      "seconds": 18.3333,
+      "verticalFovDeg": 56.48,
+      "forelegLastSection": 1099,
+      "wingDeg": 2.545,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 586.961
+    },
+    {
+      "frame": 441,
+      "seconds": 18.375,
+      "verticalFovDeg": 56.44,
+      "forelegLastSection": 1108,
+      "wingDeg": 2.561,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 586.666
+    },
+    {
+      "frame": 442,
+      "seconds": 18.4167,
+      "verticalFovDeg": 56.41,
+      "forelegLastSection": 1115,
+      "wingDeg": 2.572,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 586.357
+    },
+    {
+      "frame": 443,
+      "seconds": 18.4583,
+      "verticalFovDeg": 56.39,
+      "forelegLastSection": 1121,
+      "wingDeg": 2.577,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 586.035
+    },
+    {
+      "frame": 444,
+      "seconds": 18.5,
+      "verticalFovDeg": 56.36,
+      "forelegLastSection": 1124,
+      "wingDeg": 2.578,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 585.697
+    },
+    {
+      "frame": 445,
+      "seconds": 18.5417,
+      "verticalFovDeg": 56.33,
+      "forelegLastSection": 1125,
+      "wingDeg": 2.573,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 585.336
+    },
+    {
+      "frame": 446,
+      "seconds": 18.5833,
+      "verticalFovDeg": 56.31,
+      "forelegLastSection": 1125,
+      "wingDeg": 2.564,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 584.943
+    },
+    {
+      "frame": 447,
+      "seconds": 18.625,
+      "verticalFovDeg": 56.28,
+      "forelegLastSection": 1122,
+      "wingDeg": 2.549,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 584.503
+    },
+    {
+      "frame": 448,
+      "seconds": 18.6667,
+      "verticalFovDeg": 56.26,
+      "forelegLastSection": 1116,
+      "wingDeg": 2.531,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 584.008
+    },
+    {
+      "frame": 449,
+      "seconds": 18.7083,
+      "verticalFovDeg": 56.24,
+      "forelegLastSection": 1108,
+      "wingDeg": 2.51,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 583.502
+    },
+    {
+      "frame": 450,
+      "seconds": 18.75,
+      "verticalFovDeg": 56.21,
+      "forelegLastSection": 1098,
+      "wingDeg": 2.487,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 583.009
+    },
+    {
+      "frame": 451,
+      "seconds": 18.7917,
+      "verticalFovDeg": 56.2,
+      "forelegLastSection": 1088,
+      "wingDeg": 2.462,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 582.543
+    },
+    {
+      "frame": 452,
+      "seconds": 18.8333,
+      "verticalFovDeg": 56.18,
+      "forelegLastSection": 1077,
+      "wingDeg": 2.438,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 582.113
+    },
+    {
+      "frame": 453,
+      "seconds": 18.875,
+      "verticalFovDeg": 56.16,
+      "forelegLastSection": 1065,
+      "wingDeg": 2.414,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.729
+    },
+    {
+      "frame": 454,
+      "seconds": 18.9167,
+      "verticalFovDeg": 56.15,
+      "forelegLastSection": 1053,
+      "wingDeg": 2.393,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.396
+    },
+    {
+      "frame": 455,
+      "seconds": 18.9583,
+      "verticalFovDeg": 56.14,
+      "forelegLastSection": 1041,
+      "wingDeg": 2.375,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.118
+    },
+    {
+      "frame": 456,
+      "seconds": 19.0,
+      "verticalFovDeg": 56.12,
+      "forelegLastSection": 1030,
+      "wingDeg": 2.362,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.898
+    },
+    {
+      "frame": 457,
+      "seconds": 19.0417,
+      "verticalFovDeg": 56.12,
+      "forelegLastSection": 1018,
+      "wingDeg": 2.353,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.736
+    },
+    {
+      "frame": 458,
+      "seconds": 19.0833,
+      "verticalFovDeg": 56.11,
+      "forelegLastSection": 1003,
+      "wingDeg": 2.349,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.622
+    },
+    {
+      "frame": 459,
+      "seconds": 19.125,
+      "verticalFovDeg": 56.1,
+      "forelegLastSection": 986,
+      "wingDeg": 2.351,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 579.766
+    },
+    {
+      "frame": 460,
+      "seconds": 19.1667,
+      "verticalFovDeg": 56.1,
+      "forelegLastSection": 968,
+      "wingDeg": 2.358,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 579.39
+    },
+    {
+      "frame": 461,
+      "seconds": 19.2083,
+      "verticalFovDeg": 56.1,
+      "forelegLastSection": 950,
+      "wingDeg": 2.371,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 579.914
+    },
+    {
+      "frame": 462,
+      "seconds": 19.25,
+      "verticalFovDeg": 56.11,
+      "forelegLastSection": 935,
+      "wingDeg": 2.388,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.521
+    },
+    {
+      "frame": 463,
+      "seconds": 19.2917,
+      "verticalFovDeg": 56.13,
+      "forelegLastSection": 921,
+      "wingDeg": 2.751,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.871
+    },
+    {
+      "frame": 464,
+      "seconds": 19.3333,
+      "verticalFovDeg": 56.16,
+      "forelegLastSection": 908,
+      "wingDeg": 2.138,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.18
+    },
+    {
+      "frame": 465,
+      "seconds": 19.375,
+      "verticalFovDeg": 56.2,
+      "forelegLastSection": 896,
+      "wingDeg": 2.652,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.412
+    },
+    {
+      "frame": 466,
+      "seconds": 19.4167,
+      "verticalFovDeg": 56.26,
+      "forelegLastSection": 884,
+      "wingDeg": 2.393,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.521
+    },
+    {
+      "frame": 467,
+      "seconds": 19.4583,
+      "verticalFovDeg": 56.33,
+      "forelegLastSection": 874,
+      "wingDeg": 2.529,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.564
+    },
+    {
+      "frame": 468,
+      "seconds": 19.5,
+      "verticalFovDeg": 56.4,
+      "forelegLastSection": 864,
+      "wingDeg": 2.637,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.581
+    },
+    {
+      "frame": 469,
+      "seconds": 19.5417,
+      "verticalFovDeg": 56.49,
+      "forelegLastSection": 854,
+      "wingDeg": 2.623,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.551
+    },
+    {
+      "frame": 470,
+      "seconds": 19.5833,
+      "verticalFovDeg": 56.59,
+      "forelegLastSection": 842,
+      "wingDeg": 2.866,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.468
+    },
+    {
+      "frame": 471,
+      "seconds": 19.625,
+      "verticalFovDeg": 56.7,
+      "forelegLastSection": 830,
+      "wingDeg": 2.887,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.341
+    },
+    {
+      "frame": 472,
+      "seconds": 19.6667,
+      "verticalFovDeg": 56.82,
+      "forelegLastSection": 818,
+      "wingDeg": 3.108,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 581.096
+    },
+    {
+      "frame": 473,
+      "seconds": 19.7083,
+      "verticalFovDeg": 56.95,
+      "forelegLastSection": 806,
+      "wingDeg": 3.218,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.695
+    },
+    {
+      "frame": 474,
+      "seconds": 19.75,
+      "verticalFovDeg": 57.09,
+      "forelegLastSection": 794,
+      "wingDeg": 3.385,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.12
+    },
+    {
+      "frame": 475,
+      "seconds": 19.7917,
+      "verticalFovDeg": 57.24,
+      "forelegLastSection": 784,
+      "wingDeg": 3.55,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 579.343
+    },
+    {
+      "frame": 476,
+      "seconds": 19.8333,
+      "verticalFovDeg": 57.4,
+      "forelegLastSection": 773,
+      "wingDeg": 3.684,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 578.391
+    },
+    {
+      "frame": 477,
+      "seconds": 19.875,
+      "verticalFovDeg": 57.57,
+      "forelegLastSection": 762,
+      "wingDeg": 3.853,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 577.309
+    },
+    {
+      "frame": 478,
+      "seconds": 19.9167,
+      "verticalFovDeg": 57.75,
+      "forelegLastSection": 752,
+      "wingDeg": 3.973,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 576.155
+    },
+    {
+      "frame": 479,
+      "seconds": 19.9583,
+      "verticalFovDeg": 57.93,
+      "forelegLastSection": 743,
+      "wingDeg": 4.114,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 575.002
+    },
+    {
+      "frame": 480,
+      "seconds": 20.0,
+      "verticalFovDeg": 58.13,
+      "forelegLastSection": 736,
+      "wingDeg": 4.219,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 573.943
+    },
+    {
+      "frame": 481,
+      "seconds": 20.0417,
+      "verticalFovDeg": 58.33,
+      "forelegLastSection": 730,
+      "wingDeg": 4.318,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 573.079
+    },
+    {
+      "frame": 482,
+      "seconds": 20.0833,
+      "verticalFovDeg": 58.54,
+      "forelegLastSection": 725,
+      "wingDeg": 4.394,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 572.521
+    },
+    {
+      "frame": 483,
+      "seconds": 20.125,
+      "verticalFovDeg": 58.76,
+      "forelegLastSection": 723,
+      "wingDeg": 4.445,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 572.377
+    },
+    {
+      "frame": 484,
+      "seconds": 20.1667,
+      "verticalFovDeg": 58.99,
+      "forelegLastSection": 723,
+      "wingDeg": 4.474,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 572.592
+    },
+    {
+      "frame": 485,
+      "seconds": 20.2083,
+      "verticalFovDeg": 59.28,
+      "forelegLastSection": 729,
+      "wingDeg": 4.47,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 573.098
+    },
+    {
+      "frame": 486,
+      "seconds": 20.25,
+      "verticalFovDeg": 59.67,
+      "forelegLastSection": 744,
+      "wingDeg": 4.47,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 573.82
+    },
+    {
+      "frame": 487,
+      "seconds": 20.2917,
+      "verticalFovDeg": 60.17,
+      "forelegLastSection": 768,
+      "wingDeg": 4.472,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 575.958
+    },
+    {
+      "frame": 488,
+      "seconds": 20.3333,
+      "verticalFovDeg": 60.78,
+      "forelegLastSection": 803,
+      "wingDeg": 4.484,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 580.027
+    },
+    {
+      "frame": 489,
+      "seconds": 20.375,
+      "verticalFovDeg": 61.47,
+      "forelegLastSection": 849,
+      "wingDeg": 4.5,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 585.008
+    },
+    {
+      "frame": 490,
+      "seconds": 20.4167,
+      "verticalFovDeg": 62.22,
+      "forelegLastSection": 907,
+      "wingDeg": 4.521,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 589.935
+    },
+    {
+      "frame": 491,
+      "seconds": 20.4583,
+      "verticalFovDeg": 63.01,
+      "forelegLastSection": 973,
+      "wingDeg": 4.546,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 593.97
+    },
+    {
+      "frame": 492,
+      "seconds": 20.5,
+      "verticalFovDeg": 63.8,
+      "forelegLastSection": 1044,
+      "wingDeg": 5.44,
+      "rollDeg": 0.0,
+      "distanceWingToNose": 596.419
+    },
+    {
+      "frame": 493,
+      "seconds": 20.5417,
+      "verticalFovDeg": 64.59,
+      "forelegLastSection": 1118,
+      "wingDeg": 8.52,
+      "rollDeg": 0.018,
+      "distanceWingToNose": 597.076
+    },
+    {
+      "frame": 494,
+      "seconds": 20.5833,
+      "verticalFovDeg": 65.4,
+      "forelegLastSection": 1195,
+      "wingDeg": 8.921,
+      "rollDeg": 0.877,
+      "distanceWingToNose": 596.235
+    },
+    {
+      "frame": 495,
+      "seconds": 20.625,
+      "verticalFovDeg": 66.22,
+      "forelegLastSection": 1274,
+      "wingDeg": 13.615,
+      "rollDeg": 1.573,
+      "distanceWingToNose": 594.389
+    },
+    {
+      "frame": 496,
+      "seconds": 20.6667,
+      "verticalFovDeg": 67.04,
+      "forelegLastSection": 1352,
+      "wingDeg": 14.516,
+      "rollDeg": 1.759,
+      "distanceWingToNose": 592.142
+    },
+    {
+      "frame": 497,
+      "seconds": 20.7083,
+      "verticalFovDeg": 67.88,
+      "forelegLastSection": 1428,
+      "wingDeg": 13.095,
+      "rollDeg": 1.67,
+      "distanceWingToNose": 590.348
+    },
+    {
+      "frame": 498,
+      "seconds": 20.75,
+      "verticalFovDeg": 68.89,
+      "forelegLastSection": 1500,
+      "wingDeg": 13.729,
+      "rollDeg": 1.637,
+      "distanceWingToNose": 589.615
+    },
+    {
+      "frame": 499,
+      "seconds": 20.7917,
+      "verticalFovDeg": 70.07,
+      "forelegLastSection": 1565,
+      "wingDeg": 12.509,
+      "rollDeg": 1.904,
+      "distanceWingToNose": 589.17
+    },
+    {
+      "frame": 500,
+      "seconds": 20.8333,
+      "verticalFovDeg": 71.39,
+      "forelegLastSection": 1623,
+      "wingDeg": 11.744,
+      "rollDeg": 2.541,
+      "distanceWingToNose": 588.88
+    },
+    {
+      "frame": 501,
+      "seconds": 20.875,
+      "verticalFovDeg": 72.82,
+      "forelegLastSection": 1673,
+      "wingDeg": 12.631,
+      "rollDeg": 3.457,
+      "distanceWingToNose": 588.711
+    },
+    {
+      "frame": 502,
+      "seconds": 20.9167,
+      "verticalFovDeg": 74.31,
+      "forelegLastSection": 1712,
+      "wingDeg": 12.35,
+      "rollDeg": 4.476,
+      "distanceWingToNose": 588.44
+    },
+    {
+      "frame": 503,
+      "seconds": 20.9583,
+      "verticalFovDeg": 75.85,
+      "forelegLastSection": 1741,
+      "wingDeg": 12.18,
+      "rollDeg": 5.429,
+      "distanceWingToNose": 587.9
+    },
+    {
+      "frame": 504,
+      "seconds": 21.0,
+      "verticalFovDeg": 77.4,
+      "forelegLastSection": 1759,
+      "wingDeg": 12.654,
+      "rollDeg": 6.213,
+      "distanceWingToNose": 587.087
+    },
+    {
+      "frame": 505,
+      "seconds": 21.0417,
+      "verticalFovDeg": 78.93,
+      "forelegLastSection": 1765,
+      "wingDeg": 12.033,
+      "rollDeg": 6.81,
+      "distanceWingToNose": 586.101
+    },
+    {
+      "frame": 506,
+      "seconds": 21.0833,
+      "verticalFovDeg": 80.44,
+      "forelegLastSection": 1769,
+      "wingDeg": 11.187,
+      "rollDeg": 7.263,
+      "distanceWingToNose": 584.914
+    },
+    {
+      "frame": 507,
+      "seconds": 21.125,
+      "verticalFovDeg": 81.88,
+      "forelegLastSection": 1772,
+      "wingDeg": 10.927,
+      "rollDeg": 7.644,
+      "distanceWingToNose": 583.498
+    },
+    {
+      "frame": 508,
+      "seconds": 21.1667,
+      "verticalFovDeg": 83.24,
+      "forelegLastSection": 1775,
+      "wingDeg": 10.316,
+      "rollDeg": 8.013,
+      "distanceWingToNose": 581.805
+    },
+    {
+      "frame": 509,
+      "seconds": 21.2083,
+      "verticalFovDeg": 84.51,
+      "forelegLastSection": 1777,
+      "wingDeg": 9.643,
+      "rollDeg": 8.405,
+      "distanceWingToNose": 579.825
+    },
+    {
+      "frame": 510,
+      "seconds": 21.25,
+      "verticalFovDeg": 85.66,
+      "forelegLastSection": 1778,
+      "wingDeg": 9.6,
+      "rollDeg": 8.841,
+      "distanceWingToNose": 577.675
+    },
+    {
+      "frame": 511,
+      "seconds": 21.2917,
+      "verticalFovDeg": 86.69,
+      "forelegLastSection": 1779,
+      "wingDeg": 9.589,
+      "rollDeg": 9.287,
+      "distanceWingToNose": 575.396
+    },
+    {
+      "frame": 512,
+      "seconds": 21.3333,
+      "verticalFovDeg": 87.57,
+      "forelegLastSection": 1780,
+      "wingDeg": 9.322,
+      "rollDeg": 9.696,
+      "distanceWingToNose": 573.013
+    },
+    {
+      "frame": 513,
+      "seconds": 21.375,
+      "verticalFovDeg": 88.29,
+      "forelegLastSection": 1780,
+      "wingDeg": 9.253,
+      "rollDeg": 10.029,
+      "distanceWingToNose": 570.566
+    },
+    {
+      "frame": 514,
+      "seconds": 21.4167,
+      "verticalFovDeg": 88.84,
+      "forelegLastSection": 1780,
+      "wingDeg": 9.266,
+      "rollDeg": 10.26,
+      "distanceWingToNose": 568.091
+    },
+    {
+      "frame": 515,
+      "seconds": 21.4583,
+      "verticalFovDeg": 89.22,
+      "forelegLastSection": 1779,
+      "wingDeg": 9.007,
+      "rollDeg": 10.45,
+      "distanceWingToNose": 565.627
+    },
+    {
+      "frame": 516,
+      "seconds": 21.5,
+      "verticalFovDeg": 89.49,
+      "forelegLastSection": 1779,
+      "wingDeg": 8.709,
+      "rollDeg": 10.631,
+      "distanceWingToNose": 563.224
+    },
+    {
+      "frame": 517,
+      "seconds": 21.5417,
+      "verticalFovDeg": 89.74,
+      "forelegLastSection": 1778,
+      "wingDeg": 8.632,
+      "rollDeg": 10.732,
+      "distanceWingToNose": 560.931
+    },
+    {
+      "frame": 518,
+      "seconds": 21.5833,
+      "verticalFovDeg": 89.99,
+      "forelegLastSection": 1777,
+      "wingDeg": 8.575,
+      "rollDeg": 10.693,
+      "distanceWingToNose": 558.792
+    },
+    {
+      "frame": 519,
+      "seconds": 21.625,
+      "verticalFovDeg": 90.22,
+      "forelegLastSection": 1776,
+      "wingDeg": 8.444,
+      "rollDeg": 10.767,
+      "distanceWingToNose": 556.794
+    },
+    {
+      "frame": 520,
+      "seconds": 21.6667,
+      "verticalFovDeg": 90.44,
+      "forelegLastSection": 1775,
+      "wingDeg": 8.426,
+      "rollDeg": 10.956,
+      "distanceWingToNose": 554.96
+    },
+    {
+      "frame": 521,
+      "seconds": 21.7083,
+      "verticalFovDeg": 90.65,
+      "forelegLastSection": 1774,
+      "wingDeg": 8.559,
+      "rollDeg": 11.245,
+      "distanceWingToNose": 553.327
+    },
+    {
+      "frame": 522,
+      "seconds": 21.75,
+      "verticalFovDeg": 90.85,
+      "forelegLastSection": 1772,
+      "wingDeg": 8.671,
+      "rollDeg": 11.611,
+      "distanceWingToNose": 551.901
+    },
+    {
+      "frame": 523,
+      "seconds": 21.7917,
+      "verticalFovDeg": 91.04,
+      "forelegLastSection": 1771,
+      "wingDeg": 8.711,
+      "rollDeg": 12.029,
+      "distanceWingToNose": 550.481
+    },
+    {
+      "frame": 524,
+      "seconds": 21.8333,
+      "verticalFovDeg": 91.22,
+      "forelegLastSection": 1770,
+      "wingDeg": 8.769,
+      "rollDeg": 12.474,
+      "distanceWingToNose": 549.023
+    },
+    {
+      "frame": 525,
+      "seconds": 21.875,
+      "verticalFovDeg": 91.38,
+      "forelegLastSection": 1769,
+      "wingDeg": 8.85,
+      "rollDeg": 12.925,
+      "distanceWingToNose": 547.53
+    },
+    {
+      "frame": 526,
+      "seconds": 21.9167,
+      "verticalFovDeg": 91.54,
+      "forelegLastSection": 1768,
+      "wingDeg": 8.866,
+      "rollDeg": 13.367,
+      "distanceWingToNose": 546.008
+    },
+    {
+      "frame": 527,
+      "seconds": 21.9583,
+      "verticalFovDeg": 91.69,
+      "forelegLastSection": 1767,
+      "wingDeg": 8.806,
+      "rollDeg": 13.79,
+      "distanceWingToNose": 544.463
+    },
+    {
+      "frame": 528,
+      "seconds": 22.0,
+      "verticalFovDeg": 91.84,
+      "forelegLastSection": 1767,
+      "wingDeg": 8.746,
+      "rollDeg": 14.19,
+      "distanceWingToNose": 542.903
+    },
+    {
+      "frame": 529,
+      "seconds": 22.0417,
+      "verticalFovDeg": 91.97,
+      "forelegLastSection": 1766,
+      "wingDeg": 8.727,
+      "rollDeg": 14.567,
+      "distanceWingToNose": 541.339
+    },
+    {
+      "frame": 530,
+      "seconds": 22.0833,
+      "verticalFovDeg": 92.1,
+      "forelegLastSection": 1765,
+      "wingDeg": 8.717,
+      "rollDeg": 14.923,
+      "distanceWingToNose": 539.78
+    },
+    {
+      "frame": 531,
+      "seconds": 22.125,
+      "verticalFovDeg": 92.22,
+      "forelegLastSection": 1764,
+      "wingDeg": 8.695,
+      "rollDeg": 15.26,
+      "distanceWingToNose": 538.236
+    },
+    {
+      "frame": 532,
+      "seconds": 22.1667,
+      "verticalFovDeg": 92.33,
+      "forelegLastSection": 1763,
+      "wingDeg": 8.688,
+      "rollDeg": 15.582,
+      "distanceWingToNose": 536.72
+    },
+    {
+      "frame": 533,
+      "seconds": 22.2083,
+      "verticalFovDeg": 92.43,
+      "forelegLastSection": 1762,
+      "wingDeg": 8.724,
+      "rollDeg": 15.893,
+      "distanceWingToNose": 535.245
+    },
+    {
+      "frame": 534,
+      "seconds": 22.25,
+      "verticalFovDeg": 92.53,
+      "forelegLastSection": 1761,
+      "wingDeg": 8.788,
+      "rollDeg": 16.194,
+      "distanceWingToNose": 533.823
+    },
+    {
+      "frame": 535,
+      "seconds": 22.2917,
+      "verticalFovDeg": 92.62,
+      "forelegLastSection": 1760,
+      "wingDeg": 8.841,
+      "rollDeg": 16.485,
+      "distanceWingToNose": 532.472
+    },
+    {
+      "frame": 536,
+      "seconds": 22.3333,
+      "verticalFovDeg": 92.7,
+      "forelegLastSection": 1759,
+      "wingDeg": 8.874,
+      "rollDeg": 16.764,
+      "distanceWingToNose": 531.278
+    },
+    {
+      "frame": 537,
+      "seconds": 22.375,
+      "verticalFovDeg": 92.77,
+      "forelegLastSection": 1758,
+      "wingDeg": 8.898,
+      "rollDeg": 17.033,
+      "distanceWingToNose": 530.291
+    },
+    {
+      "frame": 538,
+      "seconds": 22.4167,
+      "verticalFovDeg": 92.84,
+      "forelegLastSection": 1758,
+      "wingDeg": 8.924,
+      "rollDeg": 17.293,
+      "distanceWingToNose": 529.534
+    },
+    {
+      "frame": 539,
+      "seconds": 22.4583,
+      "verticalFovDeg": 92.9,
+      "forelegLastSection": 1757,
+      "wingDeg": 8.943,
+      "rollDeg": 17.544,
+      "distanceWingToNose": 529.029
+    },
+    {
+      "frame": 540,
+      "seconds": 22.5,
+      "verticalFovDeg": 92.96,
+      "forelegLastSection": 1757,
+      "wingDeg": 8.946,
+      "rollDeg": 17.788,
+      "distanceWingToNose": 528.771
+    },
+    {
+      "frame": 541,
+      "seconds": 22.5417,
+      "verticalFovDeg": 93.01,
+      "forelegLastSection": 1757,
+      "wingDeg": 8.93,
+      "rollDeg": 18.026,
+      "distanceWingToNose": 528.615
+    },
+    {
+      "frame": 542,
+      "seconds": 22.5833,
+      "verticalFovDeg": 93.06,
+      "forelegLastSection": 1757,
+      "wingDeg": 8.904,
+      "rollDeg": 18.258,
+      "distanceWingToNose": 528.528
+    },
+    {
+      "frame": 543,
+      "seconds": 22.625,
+      "verticalFovDeg": 93.11,
+      "forelegLastSection": 1757,
+      "wingDeg": 8.881,
+      "rollDeg": 18.485,
+      "distanceWingToNose": 528.504
+    },
+    {
+      "frame": 544,
+      "seconds": 22.6667,
+      "verticalFovDeg": 93.14,
+      "forelegLastSection": 1757,
+      "wingDeg": 8.864,
+      "rollDeg": 18.708,
+      "distanceWingToNose": 528.538
+    },
+    {
+      "frame": 545,
+      "seconds": 22.7083,
+      "verticalFovDeg": 93.18,
+      "forelegLastSection": 1758,
+      "wingDeg": 8.852,
+      "rollDeg": 18.927,
+      "distanceWingToNose": 528.622
+    },
+    {
+      "frame": 546,
+      "seconds": 22.75,
+      "verticalFovDeg": 93.21,
+      "forelegLastSection": 1758,
+      "wingDeg": 8.842,
+      "rollDeg": 19.143,
+      "distanceWingToNose": 528.752
+    },
+    {
+      "frame": 547,
+      "seconds": 22.7917,
+      "verticalFovDeg": 93.24,
+      "forelegLastSection": 1758,
+      "wingDeg": 8.83,
+      "rollDeg": 19.356,
+      "distanceWingToNose": 528.921
+    },
+    {
+      "frame": 548,
+      "seconds": 22.8333,
+      "verticalFovDeg": 93.27,
+      "forelegLastSection": 1759,
+      "wingDeg": 8.821,
+      "rollDeg": 19.568,
+      "distanceWingToNose": 529.124
+    },
+    {
+      "frame": 549,
+      "seconds": 22.875,
+      "verticalFovDeg": 93.29,
+      "forelegLastSection": 1760,
+      "wingDeg": 8.818,
+      "rollDeg": 19.777,
+      "distanceWingToNose": 529.354
+    },
+    {
+      "frame": 550,
+      "seconds": 22.9167,
+      "verticalFovDeg": 93.32,
+      "forelegLastSection": 1760,
+      "wingDeg": 8.822,
+      "rollDeg": 19.984,
+      "distanceWingToNose": 529.607
+    },
+    {
+      "frame": 551,
+      "seconds": 22.9583,
+      "verticalFovDeg": 93.33,
+      "forelegLastSection": 1761,
+      "wingDeg": 8.833,
+      "rollDeg": 20.19,
+      "distanceWingToNose": 529.877
+    },
+    {
+      "frame": 552,
+      "seconds": 23.0,
+      "verticalFovDeg": 93.35,
+      "forelegLastSection": 1762,
+      "wingDeg": 8.844,
+      "rollDeg": 20.394,
+      "distanceWingToNose": 530.159
+    },
+    {
+      "frame": 553,
+      "seconds": 23.0417,
+      "verticalFovDeg": 93.37,
+      "forelegLastSection": 1762,
+      "wingDeg": 8.852,
+      "rollDeg": 20.597,
+      "distanceWingToNose": 530.46
+    },
+    {
+      "frame": 554,
+      "seconds": 23.0833,
+      "verticalFovDeg": 93.39,
+      "forelegLastSection": 1763,
+      "wingDeg": 8.855,
+      "rollDeg": 20.798,
+      "distanceWingToNose": 530.969
+    },
+    {
+      "frame": 555,
+      "seconds": 23.125,
+      "verticalFovDeg": 93.4,
+      "forelegLastSection": 1764,
+      "wingDeg": 8.854,
+      "rollDeg": 21.016,
+      "distanceWingToNose": 531.726
+    },
+    {
+      "frame": 556,
+      "seconds": 23.1667,
+      "verticalFovDeg": 93.42,
+      "forelegLastSection": 1765,
+      "wingDeg": 8.851,
+      "rollDeg": 21.324,
+      "distanceWingToNose": 532.693
+    },
+    {
+      "frame": 557,
+      "seconds": 23.2083,
+      "verticalFovDeg": 93.44,
+      "forelegLastSection": 1766,
+      "wingDeg": 8.846,
+      "rollDeg": 21.722,
+      "distanceWingToNose": 533.828
+    },
+    {
+      "frame": 558,
+      "seconds": 23.25,
+      "verticalFovDeg": 93.46,
+      "forelegLastSection": 1767,
+      "wingDeg": 8.836,
+      "rollDeg": 22.204,
+      "distanceWingToNose": 535.093
+    },
+    {
+      "frame": 559,
+      "seconds": 23.2917,
+      "verticalFovDeg": 93.47,
+      "forelegLastSection": 1768,
+      "wingDeg": 8.82,
+      "rollDeg": 22.763,
+      "distanceWingToNose": 536.441
+    },
+    {
+      "frame": 560,
+      "seconds": 23.3333,
+      "verticalFovDeg": 93.49,
+      "forelegLastSection": 1769,
+      "wingDeg": 8.796,
+      "rollDeg": 23.392,
+      "distanceWingToNose": 537.783
+    },
+    {
+      "frame": 561,
+      "seconds": 23.375,
+      "verticalFovDeg": 93.51,
+      "forelegLastSection": 1770,
+      "wingDeg": 8.77,
+      "rollDeg": 24.081,
+      "distanceWingToNose": 539.179
+    },
+    {
+      "frame": 562,
+      "seconds": 23.4167,
+      "verticalFovDeg": 93.53,
+      "forelegLastSection": 1771,
+      "wingDeg": 8.745,
+      "rollDeg": 24.82,
+      "distanceWingToNose": 540.591
+    },
+    {
+      "frame": 563,
+      "seconds": 23.4583,
+      "verticalFovDeg": 93.54,
+      "forelegLastSection": 1771,
+      "wingDeg": 8.724,
+      "rollDeg": 25.595,
+      "distanceWingToNose": 541.974
+    },
+    {
+      "frame": 564,
+      "seconds": 23.5,
+      "verticalFovDeg": 93.56,
+      "forelegLastSection": 1771,
+      "wingDeg": 8.738,
+      "rollDeg": 26.39,
+      "distanceWingToNose": 543.048
+    },
+    {
+      "frame": 565,
+      "seconds": 23.5417,
+      "verticalFovDeg": 93.58,
+      "forelegLastSection": 1770,
+      "wingDeg": 9.377,
+      "rollDeg": 27.183,
+      "distanceWingToNose": 543.587
+    },
+    {
+      "frame": 566,
+      "seconds": 23.5833,
+      "verticalFovDeg": 93.6,
+      "forelegLastSection": 1769,
+      "wingDeg": 10.061,
+      "rollDeg": 27.948,
+      "distanceWingToNose": 544.192
+    },
+    {
+      "frame": 567,
+      "seconds": 23.625,
+      "verticalFovDeg": 93.61,
+      "forelegLastSection": 1767,
+      "wingDeg": 10.621,
+      "rollDeg": 28.654,
+      "distanceWingToNose": 545.009
+    },
+    {
+      "frame": 568,
+      "seconds": 23.6667,
+      "verticalFovDeg": 93.63,
+      "forelegLastSection": 1766,
+      "wingDeg": 11.085,
+      "rollDeg": 29.26,
+      "distanceWingToNose": 545.959
+    },
+    {
+      "frame": 569,
+      "seconds": 23.7083,
+      "verticalFovDeg": 93.64,
+      "forelegLastSection": 1765,
+      "wingDeg": 11.57,
+      "rollDeg": 29.719,
+      "distanceWingToNose": 546.961
+    },
+    {
+      "frame": 570,
+      "seconds": 23.75,
+      "verticalFovDeg": 93.66,
+      "forelegLastSection": 1765,
+      "wingDeg": 12.078,
+      "rollDeg": 29.971,
+      "distanceWingToNose": 547.881
+    },
+    {
+      "frame": 571,
+      "seconds": 23.7917,
+      "verticalFovDeg": 93.67,
+      "forelegLastSection": 1766,
+      "wingDeg": 12.41,
+      "rollDeg": 30.033,
+      "distanceWingToNose": 547.771
+    },
+    {
+      "frame": 572,
+      "seconds": 23.8333,
+      "verticalFovDeg": 93.69,
+      "forelegLastSection": 1767,
+      "wingDeg": 12.561,
+      "rollDeg": 30.064,
+      "distanceWingToNose": 546.391
+    },
+    {
+      "frame": 573,
+      "seconds": 23.875,
+      "verticalFovDeg": 93.71,
+      "forelegLastSection": 1769,
+      "wingDeg": 12.23,
+      "rollDeg": 30.065,
+      "distanceWingToNose": 543.979
+    },
+    {
+      "frame": 574,
+      "seconds": 23.9167,
+      "verticalFovDeg": 93.72,
+      "forelegLastSection": 1770,
+      "wingDeg": 12.205,
+      "rollDeg": 30.066,
+      "distanceWingToNose": 541.185
+    },
+    {
+      "frame": 575,
+      "seconds": 23.9583,
+      "verticalFovDeg": 93.72,
+      "forelegLastSection": 1771,
+      "wingDeg": 12.427,
+      "rollDeg": 30.067,
+      "distanceWingToNose": 538.667
+    }
+  ]
+}

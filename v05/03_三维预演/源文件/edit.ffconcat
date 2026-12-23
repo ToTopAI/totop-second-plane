@@ -1,0 +1,5 @@
+ffconcat version 1.0
+file 'TangleA.mp4'
+duration 21.250000
+file 'PullAway.mp4'
+duration 2.750000

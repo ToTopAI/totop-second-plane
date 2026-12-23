@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第二架　·　分镜剧本</title><style>
+:root{color-scheme:dark;--bg:#0b1016;--text:#f2f6fa;--hint:#9cb1c5;--dim:#8094a5;--line:#2a3947;--ice:#bde4fb;--cue:#eec28a;--serif:'Songti SC','Source Han Serif SC','STSong','SimSun',serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(90% 115% at 18% 20%,#172634 0%,#0d151e 50%,var(--bg) 85%);color:var(--text);font:15px/1.75 'Segoe UI','PingFang SC','Microsoft YaHei UI',sans-serif}
+main{display:grid;grid-template-columns:min(50.05dvh,42vw,600px) minmax(355px,584px);align-items:center;gap:clamp(25px,5vw,84px);width:fit-content;max-width:94vw;padding:4dvh 0}
+figure{margin:0;align-self:center;position:relative}video{aspect-ratio:9/16;display:block;width:100%;background:#030508;box-shadow:0 19px 65px #0008;outline:1px solid #ffffff15}video:fullscreen{object-fit:contain;outline:0;height:100vh;width:100vw}
+a{color:inherit;text-decoration:none}a:hover{color:var(--ice);text-decoration:underline;text-underline-offset:5px}
+aside{min-width:0}
+header,footer,section,nav,menu,.bar{display:flex;align-items:center;gap:13px}
+header,footer,section{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:clamp(12px,2.4vh,32px)}
+.brand{letter-spacing:.28em;color:var(--hint);font-size:12px}
+h1{font:600 clamp(35px,5.2vh,62px)/1.16 var(--serif);letter-spacing:.14em;margin:9px 0 0}
+small,output,mark,nav span{font-family:'Cascadia Mono','SF Mono',Consolas,monospace;font-variant-numeric:tabular-nums}
+header div+div{text-align:right;color:var(--dim);font-size:13px;align-self:end;line-height:1.85}
+header small{font-size:13px;letter-spacing:.08em;color:var(--hint)}
+button{font:inherit;color:inherit;cursor:pointer;border:none;padding:0;background:none;outline-offset:4px}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ice)}
+button:hover{color:white}
+nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(4px,.5vw,8px);margin:clamp(18px,2.95vh,36px) 0 15px}
+nav button{display:flex;flex-direction:column;gap:8px;align-items:stretch;transition:filter .22s;color:var(--dim)}
+nav img{width:100%;height:auto;aspect-ratio:9/16;display:block;opacity:.62;transition:opacity .18s;object-fit:cover}
+nav button[aria-current="true"]{color:var(--cue)}
+nav button[aria-current="true"] img{outline:2px solid var(--cue);outline-offset:0;opacity:1}
+nav button:hover img{opacity:1}
+nav span{font-size:12px;line-height:1.15;letter-spacing:.12em}
+menu{margin:15px 0 0;padding:0;gap:5px;flex-wrap:wrap;min-height:37px}
+menu button,.arrows button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:35px;padding:0 12px;border:1px solid var(--line);border-radius:4px;font-size:13px;color:#d2dee9}
+menu button:hover,.arrows button:hover{background:#243644}
+menu button[aria-pressed=true]{background:#eec28a18;border-color:var(--cue);color:var(--cue)}
+#play{color:#071523;background:var(--ice);font-weight:600;border-color:var(--ice);min-width:85px}
+#play:hover{background:white}
+svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6}
+#pace{min-width:53px}
+output{margin-left:auto;letter-spacing:.03em;color:var(--ice);font-size:14px}
+.bar{gap:3px;margin-top:14px;height:4px}
+.bar i{display:block;height:100%;background:linear-gradient(to right,var(--cue) var(--fraction,0%),#314352 var(--fraction,0%))}
+article{margin:clamp(20px,3.5vh,43px) 0 10px;min-height:clamp(245px,32vh,320px)}
+section{margin-bottom:14px;align-items:baseline;flex-wrap:wrap;gap:8px}
+h2{font-size:clamp(20px,2.86vh,30px);line-height:1.36;letter-spacing:.06em;margin:0;font-weight:600}
+mark{background:transparent;color:var(--cue);font-size:.75em;padding-right:16px;font-weight:400}
+#dur{color:var(--hint);font-size:13px;letter-spacing:.025em}
+p{max-width:41em;margin:0 0 8px;font-size:clamp(14px,1.8vh,17px);line-height:1.83;color:#d6dfe9;letter-spacing:.021em}
+strong{font-weight:600;color:#fff}
+footer{border-top:1px solid var(--line);padding-top:15px;color:var(--hint);font-size:12px;gap:8px;flex-wrap:wrap}
+.arrows{display:flex;align-items:center;gap:4px}.arrows button{padding:0 10px;min-height:32px}
+.arrows button:disabled{opacity:.28;cursor:default;background:transparent}
+footer a{margin-left:auto}
+#problem{color:var(--cue)}
+@media(min-width:851px) and (max-height:820px){
+main{padding:2.8dvh 0}header{padding-bottom:11px}h1{font-size:36px;margin:3px 0 0}
+nav{margin:17px 0 11px}nav img{height:clamp(76px,13.5vh,111px)}article{min-height:243px;margin-top:20px}p{line-height:1.68;margin-bottom:6px;font-size:14px}section{margin-bottom:11px}}
+@media(max-width:850px){
+body{align-content:start}
+main{width:min(622px,92vw);grid-template-columns:1fr;padding:2.6dvh 0 38px;gap:21px}
+figure{width:min(34dvh,69vw);justify-self:center}
+aside{display:flex;flex-direction:column}
+header{padding:0 0 10px}h1{font-size:30px;margin:3px 0 0}
+header div+div,header small{font-size:11px}.brand{font-size:10px}
+nav{margin:14px 0 0}nav img{max-height:90px}
+menu{margin-top:13px}
+article{margin:22px 0 11px;min-height:0}
+footer>span{display:none}#dur{font-size:12px}
+menu button{font-size:12px;padding:0 8px}#play{min-width:72px}output{font-size:12px}
+}
+@media(max-width:391px){output{font-size:11px}menu{gap:4px}menu button{padding:0 6px}footer{font-size:11px}.arrows button{font-size:12px;padding:0 7px}}
+@media print{body{color:#111;background:white}main{display:block;width:95%}figure,nav,menu,.bar,footer{display:none}article{min-height:0;break-inside:avoid}p,h2,mark,#dur{color:#111}}
+</style></head>
+<body>
+<main><figure><video id="v" src="./第二架_24秒_修订版.mp4" playsinline preload="auto" controls aria-label="第二架 · 24 秒有声样片"></video></figure>
+<aside><header><div><div class="brand">云层之上的蛛网</div><h1>第二架</h1></div><div>分镜剧本　/　舷窗视角<br><small>24 s　·　9∶16　·　24 fps</small></div></header>
+<nav aria-label="按场次定位"></nav>
+<menu><button id="play"><svg viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></svg><span>播放</span></button>
+<button id="solo" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 12V9a3 3 0 0 1 3-3h13m-4-4 4 4-4 4m4 2v3a3 3 0 0 1-3 3H4m4 4-4-4 4-4"/></svg>循环本幕</button>
+<button id="pace" aria-label="切换播放速度" aria-pressed="false">1×</button>
+<output id="time">00.00 / 24.00</output></menu>
+<div class="bar" aria-hidden="true"></div>
+<article><section><h2><mark></mark><span></span></h2><small id="dur"></small></section><div id="copy"></div></article>
+<footer><div class="arrows"><button id="prev">上一幕</button><button id="next">下一幕</button></div>
+<span>空格播放或暂停　← → 逐帧</span>
+<a href="./第二架_24秒剧本.md" target="_blank">全文</a>
+<a href="./第二架_24秒_修订版.mp4" target="_blank">单独看片 ↗</a></footer>
+<div id="problem" role="alert" hidden></div></aside></main><script>
+const shots=__SHOTS__,get=s=>document.querySelector(s),v=get('#v'),play=get('#play'),solo=get('#solo'),pace=get('#pace'),bar=get('.bar'),nav=get('nav'),time=get('#time'),prev=get('#prev'),next=get('#next'),rate=24;
+let scene=-1,repeat=-1,scheduled=0;
+const ticks=[],tiles=[];
+shots.forEach((s,j)=>{
+ let b=document.createElement('button'),i=document.createElement('i');b.title=s.id+'　'+s.title+'　'+s.range;b.setAttribute('aria-label',b.title);
+ b.innerHTML='<img src="'+s.thumb+'" alt=""><span>'+s.id+'</span>';b.onclick=()=>go(j);
+ nav.appendChild(b);tiles.push(b);i.style.flexGrow=s.last-s.first;bar.appendChild(i);ticks.push(i);
+});
+const stamp=x=>Math.min(24,Math.max(0,x)).toFixed(2).padStart(5,'0');
+const idx=frame=>Math.max(0,shots.findLastIndex(s=>s.first<=frame));
+function display(j){
+ if(scene===j)return;
+ let s=shots[j];scene=j;
+ get('mark').textContent=s.id;get('h2 span').textContent=s.title;get('#copy').innerHTML=s.text;
+ get('#dur').textContent=s.range;prev.disabled=j===0;next.disabled=j===shots.length-1;
+ tiles.forEach((b,i)=>b.setAttribute('aria-current',String(i===j)))
+}
+function draw(t=v.currentTime){
+ let frame=Math.min(575,Math.max(0,Math.floor(t*rate+.0001)));
+ display(idx(frame));
+ time.textContent=stamp(t)+' / 24.00';
+ shots.forEach((s,j)=>ticks[j].style.setProperty('--fraction',Math.max(0,Math.min(100,100*(t*rate-s.first)/(s.last-s.first)))+'%'))
+}
+function position(f){
+ f=Math.max(0,Math.min(575,f));if(repeat!==-1)repeat=idx(f);
+ v.currentTime=(f+.0003)/rate;draw(v.currentTime)
+}
+function go(j){if(j>=0&&j<shots.length)position(shots[j].first)}
+function tick(){
+ scheduled=0;if(v.paused)return;
+ if(repeat!==-1&&!v.seeking&&v.currentTime*rate+.001>=shots[repeat].last){position(shots[repeat].first)}
+ draw();scheduled=requestAnimationFrame(tick)
+}
+function button(){
+ play.querySelector('path').setAttribute('d',v.paused?'M6 4l13 8-13 8z':'M6 4h4v16H6zm8 0h4v16h-4z');
+ play.querySelector('span').textContent=v.paused?(v.ended?'重播':'播放'):'暂停'
+}
+function report(){let e=get('#problem');e.hidden=false;e.textContent='请将本页和同目录的《第二架_24秒_修订版.mp4》一起打开。'}
+v.addEventListener('error',report);
+v.addEventListener('play',()=>{button();if(!scheduled)scheduled=requestAnimationFrame(tick)});
+v.addEventListener('pause',()=>{cancelAnimationFrame(scheduled);scheduled=0;button();draw()});
+v.addEventListener('seeked',()=>{draw();if(repeat!==-1)repeat=scene});
+v.addEventListener('loadedmetadata',()=>draw());
+v.addEventListener('ratechange',()=>{pace.textContent=v.playbackRate+'×';pace.setAttribute('aria-pressed',String(v.playbackRate!==1))});
+v.addEventListener('ended',()=>{if(repeat!==-1){go(repeat);v.play().catch(report)}else{draw();button()}});
+play.onclick=()=>{if(!v.paused){v.pause();return}if(v.ended||v.currentTime>=23.998)go(repeat<0?0:repeat);v.play().catch(report)};
+solo.onclick=()=>{repeat=repeat<0?scene:-1;solo.setAttribute('aria-pressed',String(repeat>=0));if(repeat>=0){go(repeat);v.play().catch(report)}};
+pace.onclick=()=>{v.playbackRate=v.playbackRate===1?.5:v.playbackRate===.5?.25:1};
+prev.onclick=()=>go(scene-1);next.onclick=()=>go(scene+1);
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||document.fullscreenElement)return;
+ if(e.code==='Space'){e.preventDefault();play.click()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();v.pause();let now=Math.min(575,Math.floor(v.currentTime*rate+.0002));position(now+(e.key==='ArrowLeft'?-1:1))
+ }
+ if(/^[1-8]$/.test(e.key))go(Number(e.key)-1)
+},true);
+draw(0);if(v.error)report()
+</script>
+</body></html>

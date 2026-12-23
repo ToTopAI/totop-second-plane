@@ -1,0 +1,10 @@
+{
+  "firstPart": 396,
+  "lastPart": 180,
+  "compared": 576,
+  "changedFrames": 0,
+  "startOfLastPart": 396,
+  "method": "Decoded YUV frame match in sequence",
+  "audio": "Decoded continuous stereo PCM matches original",
+  "audioHash": "SHA256=e739563f4dd2f84e053ab05eb4a98df4bb6ca04b4b5a236675a16d3c9d99984f"
+}

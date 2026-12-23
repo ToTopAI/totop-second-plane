@@ -1,0 +1,8 @@
+const fs=require('fs'),d=JSON.parse(fs.readFileSync('dynamics.json','utf8'));
+const mag=v=>Math.hypot(...v),diff=(a,b)=>a.slice(0,3).map((x,i)=>x-b[i]),v=(i,k)=>diff(d[i+1][k],d[i-1][k]).map(x=>x*12),vel=(i,k)=>mag(v(i,k)),acc=(i,k)=>mag(diff(v(i+1,k),v(i-1,k)))*12,dist=(i,a,b)=>mag(diff(d[i][a],d[i][b])),screen=(i,k)=>[540+d[i][k][3]*540,960-d[i][k][4]*960].map(Math.round),theta=(x,y)=>Math.acos(Math.max(-1,Math.min(1,x.reduce((s,e,i)=>s+e*y[i],0)/mag(x)/mag(y))))*180/Math.PI;
+let analyze=(a,b,k)=>{let peak=0,rate=0,sp=0,ar=0;for(let i=a;i<=b;i++){let q=acc(i,k);if(q>peak){peak=q;ar=i}q=vel(i,k);if(q>rate){rate=q;sp=i}}return [a,b,k,Math.round(rate),sp,Math.round(peak),ar].join(' ')};
+for(let key of ['bg','near','hook','ag','eye']) for(let [a,b] of [[2,34],[35,64],[65,107],[108,201],[202,337],[338,391],[392,462],[463,488],[489,533],[534,570]])console.log(analyze(a,b,key));
+console.log('Frame. t. Grip.xy. plane range. H->B distance. H->A. B(nose)->A. Grip speed. Nose speed. Claw speed. Eye speed. H->B relative change. Grip motion to force angle')
+for(let i of [3,20,30,34,37,39,42,43,44,45,46,47,51,56,64,68,78,99,108,140,171,181,194,200,203,205,211,222,233,250,268,288,320,333,338,339,340,341,342,343,344,345,346,347,348,349,350,354,359,365,371,375,379,382,386,391,396,402,405,409,415,425,438,445,451,456,461,462,466,470,475,479,485,486,487,488,490,492,494,496,498,500,506,510,515,519,525,535,543,549,556,562,568]){
+ const x=d[i];console.log(i,(i/24).toFixed(2),screen(i,'bg').join(','),...[mag(x.near.slice(0,3)),dist(i,'hook','bg'),dist(i,'hook','ag'),dist(i,'near','ag'),vel(i,'bg'),vel(i,'near'),vel(i,'hook'),vel(i,'eye'),dist(i+1,'hook','bg')-dist(i,'hook','bg'),theta(v(i,'bg'),diff(x.hook,x.bg))].map(n=>+n.toFixed(1)))
+}

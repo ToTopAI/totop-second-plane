@@ -1,0 +1,58 @@
+{
+  "method": "Comparison of channel RMS in PCM. Mono 220 to 8000 Hz is a diagnostic approximation only.",
+  "seconds": 24.0,
+  "lrCorr": 0.848,
+  "monoLossDb": 0.35,
+  "marks": [
+    {
+      "at": 1.542,
+      "peak5ms": 1.627,
+      "leadDB": -25.08,
+      "hitDB": -26.868,
+      "delta": -1.8
+    },
+    {
+      "at": 14.125,
+      "peak5ms": 14.135,
+      "leadDB": -29.214,
+      "hitDB": -20.714,
+      "delta": 8.5
+    },
+    {
+      "at": 14.375,
+      "peak5ms": 14.385,
+      "leadDB": -24.497,
+      "hitDB": -19.922,
+      "delta": 4.6
+    },
+    {
+      "at": 19.25,
+      "peak5ms": 19.25,
+      "leadDB": -23.719,
+      "hitDB": -27.319,
+      "delta": -3.6
+    },
+    {
+      "at": 20.25,
+      "peak5ms": 20.25,
+      "leadDB": -31.083,
+      "hitDB": -15.543,
+      "delta": 15.5
+    },
+    {
+      "at": 20.5,
+      "peak5ms": 20.505,
+      "leadDB": -21.483,
+      "hitDB": -17.51,
+      "delta": 4.0
+    },
+    {
+      "at": 23.583,
+      "peak5ms": 23.598,
+      "leadDB": -22.598,
+      "hitDB": -20.26,
+      "delta": 2.3
+    }
+  ],
+  "afterFadeMax": -120.5
+}

@@ -1,0 +1,83 @@
+{
+  "length": 24,
+  "ratio": 0.5625,
+  "initial": 0,
+  "step": 487,
+  "speed": 0.5,
+  "loop": [
+    1,
+    1,
+    2
+  ],
+  "desktop": {
+    "w": 1344,
+    "h": 820,
+    "ow": 1344,
+    "oh": 820,
+    "vw": 410.40625,
+    "vh": 729.609375,
+    "visible": true,
+    "titles": 8
+  },
+  "mobile": {
+    "w": 390,
+    "h": 844,
+    "ow": 390,
+    "oh": 1185,
+    "vw": 269.09375,
+    "vh": 478.375,
+    "visible": true,
+    "titles": 8
+  },
+  "chapters": [
+    {
+      "index": 0,
+      "frame": 0,
+      "title": "并飞",
+      "length": 95
+    },
+    {
+      "index": 1,
+      "frame": 37,
+      "title": "撞网",
+      "length": 131
+    },
+    {
+      "index": 2,
+      "frame": 68,
+      "title": "勒紧",
+      "length": 103
+    },
+    {
+      "index": 3,
+      "frame": 108,
+      "title": "整片天空",
+      "length": 102
+    },
+    {
+      "index": 4,
+      "frame": 201,
+      "title": "收网的东西",
+      "length": 125
+    },
+    {
+      "index": 5,
+      "frame": 339,
+      "title": "第一架",
+      "length": 87
+    },
+    {
+      "index": 6,
+      "frame": 396,
+      "title": "另一头",
+      "length": 148
+    },
+    {
+      "index": 7,
+      "frame": 486,
+      "title": "第二架",
+      "length": 142
+    }
+  ],
+  "errors": []
+}
