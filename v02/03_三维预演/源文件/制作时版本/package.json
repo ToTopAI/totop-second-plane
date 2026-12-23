@@ -1,0 +1,15 @@
+{
+  "name": "the-second-aircraft",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "capture": "node record.cjs preview",
+    "layout": "node extract.cjs"
+  },
+  "dependencies": {
+    "esbuild": "0.25.5",
+    "puppeteer-core": "24.10.2",
+    "three": "0.170.0"
+  }
+}

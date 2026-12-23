@@ -1,0 +1,994 @@
+{
+  "generated_at": "2026-12-22T06:22:24.898498+00:00",
+  "inputs": [
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 941,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1672
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/近机反射环境.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "393506800",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/近机反射环境.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "1967534",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 941,
+            "coded_width": 1672,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 941,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1672
+          }
+        ]
+      },
+      "sha256": "89acb9d0f16e9c10d20b433517cbc66e92151d0d6b8331f670d84ad5afcf1427",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 941,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1672
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/前钩参考.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "419830800",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/前钩参考.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2099154",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 941,
+            "coded_width": 1672,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 941,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1672
+          }
+        ]
+      },
+      "sha256": "ef5615850c80b3d3235e9692a769da60c7d5dc84e5f381cf48da59a60c4c4a02",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1254,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1254
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/前足黑甲.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "683640000",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/前足黑甲.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "3418200",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1254,
+            "coded_width": 1254,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1254,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1254
+          }
+        ]
+      },
+      "sha256": "8102a32ea19748b9f22a54f6b317c0dc91a27781f09adb484fd2e07080e43141",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1024,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1536
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/双发客机.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "417615600",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/双发客机.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2088078",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1024,
+            "coded_width": 1536,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1024,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1536
+          }
+        ]
+      },
+      "sha256": "98b3459ba2c40b6cc162cce809c86f994a693f57e2a938a61cca1014f9ce1bb6",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 941,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1672
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/头胸与眼群.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "587609000",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/头胸与眼群.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2938045",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 941,
+            "coded_width": 1672,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 941,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1672
+          }
+        ]
+      },
+      "sha256": "07f2b14c948378bb2761d6af979c88ce3b4d93be217a2d3834e38984282e91dc",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1024,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1536
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/银翼蒙皮.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "523367800",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/银翼蒙皮.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2616839",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1024,
+            "coded_width": 1536,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1024,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1536
+          }
+        ]
+      },
+      "sha256": "7926e860da9a88859a34191dbb6ffd23c9cf7b744e28b78281713f93abdb4b84",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1672,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 941
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/云海纵深.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "400181600",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/云海纵深.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2000908",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1672,
+            "coded_width": 941,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1672,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 941
+          }
+        ]
+      },
+      "sha256": "f35279e0d6149d6fea557a4adf69f90823a825a8ef5f09e44a19dd372a3f648b",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1672,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 941
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/造型基准.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "512626600",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/造型基准.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2563133",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1672,
+            "coded_width": 941,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1672,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 941
+          }
+        ]
+      },
+      "sha256": "91898d28aa94839035d643d533d97c8e730933f0333050237efedf789884e562",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1254,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 1254
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/主眼周围甲片.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "712871000",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/主眼周围甲片.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "3564355",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1254,
+            "coded_width": 1254,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1254,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 1254
+          }
+        ]
+      },
+      "sha256": "f34c6fb52fce43b01ffd4a2a5a678e2bf58e66f430bafe53aaabebfaf588b75e",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [],
+        "duration_seconds": 0.04,
+        "format": "image2",
+        "video_streams": [
+          {
+            "average_frame_rate": "25/1",
+            "codec": "png",
+            "color_range": "pc",
+            "color_space": "gbr",
+            "height": 1672,
+            "index": 0,
+            "pixel_format": "rgb24",
+            "real_frame_rate": "25/1",
+            "rotation": null,
+            "width": 941
+          }
+        ]
+      },
+      "path": "v02/03_三维预演/材质/最初概念.png",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "472195000",
+          "duration": "0.040000",
+          "filename": "v02/03_三维预演/材质/最初概念.png",
+          "format_name": "image2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 50,
+          "size": "2360975",
+          "start_time": "0.000000"
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "25/1",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "png",
+            "codec_tag": "0x0000",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_type": "video",
+            "coded_height": 1672,
+            "coded_width": 941,
+            "color_range": "pc",
+            "color_space": "gbr",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 0,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "0.040000",
+            "duration_ts": 1,
+            "film_grain": 0,
+            "has_b_frames": 0,
+            "height": 1672,
+            "index": 0,
+            "level": -99,
+            "pix_fmt": "rgb24",
+            "r_frame_rate": "25/1",
+            "refs": 1,
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "time_base": "1/25",
+            "width": 941
+          }
+        ]
+      },
+      "sha256": "9ede48bf18367f47ef2c81d5372149c811a3564f9a72a003b797a5809ba86879",
+      "volume_scans": []
+    },
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 0,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 24.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": []
+      },
+      "path": "v02/03_三维预演/源文件/amb.m4a",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "256557",
+          "duration": "24.000000",
+          "filename": "v02/03_三维预演/源文件/amb.m4a",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 1,
+          "probe_score": 100,
+          "size": "769671",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "M4A isomiso2",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "M4A ",
+            "minor_version": "512"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "254563",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 1152000,
+            "extradata_size": 5,
+            "id": "0x1",
+            "index": 0,
+            "initial_padding": 0,
+            "nb_frames": "1126",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "fc9e2170a45d413b5d34869db3e58e862c887a0f0398e53ff64c5961f2f95923",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000001fa841f9840] n_samples: 0\n[Parsed_volumedetect_0 @ 000001fa8423a400] n_samples: 2304000\n[Parsed_volumedetect_0 @ 000001fa8423a400] mean_volume: -17.0 dB\n[Parsed_volumedetect_0 @ 000001fa8423a400] max_volume: -2.0 dB\n[Parsed_volumedetect_0 @ 000001fa8423a400] histogram_2db: 1733\n[Parsed_volumedetect_0 @ 000001fa8423a400] histogram_3db: 3229",
+          "stream_index": 0
+        }
+      ]
+    }
+  ]
+}
