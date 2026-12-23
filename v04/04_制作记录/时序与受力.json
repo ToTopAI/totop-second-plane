@@ -1,0 +1,343 @@
+{
+  "fps": 24,
+  "firstFrame": 0,
+  "units": "m",
+  "lift": [
+    {
+      "frame": 345,
+      "hookToWing": 21.7384,
+      "nearNoseY": -14.21
+    },
+    {
+      "frame": 346,
+      "hookToWing": 21.5683,
+      "nearNoseY": -14.04
+    },
+    {
+      "frame": 347,
+      "hookToWing": 21.5089,
+      "nearNoseY": -13.42
+    },
+    {
+      "frame": 348,
+      "hookToWing": 21.3297,
+      "nearNoseY": -13.27
+    },
+    {
+      "frame": 349,
+      "hookToWing": 21.2965,
+      "nearNoseY": -12.73
+    },
+    {
+      "frame": 350,
+      "hookToWing": 21.242,
+      "nearNoseY": -12.28
+    },
+    {
+      "frame": 351,
+      "hookToWing": 21.1368,
+      "nearNoseY": -12.01
+    },
+    {
+      "frame": 352,
+      "hookToWing": 21.1373,
+      "nearNoseY": -11.53
+    },
+    {
+      "frame": 353,
+      "hookToWing": 21.159,
+      "nearNoseY": -11.26
+    },
+    {
+      "frame": 354,
+      "hookToWing": 21.201,
+      "nearNoseY": -10.97
+    },
+    {
+      "frame": 355,
+      "hookToWing": 21.3091,
+      "nearNoseY": -10.56
+    },
+    {
+      "frame": 356,
+      "hookToWing": 21.3773,
+      "nearNoseY": -10.24
+    },
+    {
+      "frame": 357,
+      "hookToWing": 21.45,
+      "nearNoseY": -9.84
+    },
+    {
+      "frame": 358,
+      "hookToWing": 21.511,
+      "nearNoseY": -9.4
+    },
+    {
+      "frame": 359,
+      "hookToWing": 21.552,
+      "nearNoseY": -9
+    },
+    {
+      "frame": 360,
+      "hookToWing": 21.5987,
+      "nearNoseY": -8.54
+    },
+    {
+      "frame": 361,
+      "hookToWing": 21.659,
+      "nearNoseY": -8.06
+    },
+    {
+      "frame": 362,
+      "hookToWing": 21.7255,
+      "nearNoseY": -7.6
+    },
+    {
+      "frame": 363,
+      "hookToWing": 21.7762,
+      "nearNoseY": -7.1
+    },
+    {
+      "frame": 364,
+      "hookToWing": 21.8496,
+      "nearNoseY": -6.6
+    },
+    {
+      "frame": 365,
+      "hookToWing": 21.8942,
+      "nearNoseY": -6.1
+    },
+    {
+      "frame": 366,
+      "hookToWing": 21.9429,
+      "nearNoseY": -5.59
+    },
+    {
+      "frame": 367,
+      "hookToWing": 21.9859,
+      "nearNoseY": -5.09
+    },
+    {
+      "frame": 368,
+      "hookToWing": 22.0318,
+      "nearNoseY": -4.59
+    },
+    {
+      "frame": 369,
+      "hookToWing": 22.0834,
+      "nearNoseY": -4.08
+    },
+    {
+      "frame": 370,
+      "hookToWing": 22.127,
+      "nearNoseY": -3.58
+    },
+    {
+      "frame": 371,
+      "hookToWing": 22.162,
+      "nearNoseY": -3.08
+    },
+    {
+      "frame": 372,
+      "hookToWing": 22.1903,
+      "nearNoseY": -2.58
+    },
+    {
+      "frame": 373,
+      "hookToWing": 22.2061,
+      "nearNoseY": -2.1
+    },
+    {
+      "frame": 374,
+      "hookToWing": 22.2329,
+      "nearNoseY": -1.62
+    },
+    {
+      "frame": 375,
+      "hookToWing": 22.2499,
+      "nearNoseY": -1.16
+    },
+    {
+      "frame": 376,
+      "hookToWing": 22.257,
+      "nearNoseY": -0.72
+    },
+    {
+      "frame": 377,
+      "hookToWing": 22.2669,
+      "nearNoseY": -0.31
+    },
+    {
+      "frame": 378,
+      "hookToWing": 22.2757,
+      "nearNoseY": 0.07
+    },
+    {
+      "frame": 379,
+      "hookToWing": 22.2956,
+      "nearNoseY": 0.41
+    },
+    {
+      "frame": 380,
+      "hookToWing": 22.2987,
+      "nearNoseY": 0.72
+    },
+    {
+      "frame": 381,
+      "hookToWing": 22.3136,
+      "nearNoseY": 0.98
+    },
+    {
+      "frame": 382,
+      "hookToWing": 22.3237,
+      "nearNoseY": 1.2
+    },
+    {
+      "frame": 383,
+      "hookToWing": 22.334,
+      "nearNoseY": 1.37
+    },
+    {
+      "frame": 384,
+      "hookToWing": 22.3365,
+      "nearNoseY": 1.49
+    },
+    {
+      "frame": 385,
+      "hookToWing": 22.3313,
+      "nearNoseY": 1.56
+    },
+    {
+      "frame": 386,
+      "hookToWing": 22.3263,
+      "nearNoseY": 1.57
+    },
+    {
+      "frame": 387,
+      "hookToWing": 22.311,
+      "nearNoseY": 1.52
+    },
+    {
+      "frame": 388,
+      "hookToWing": 22.2774,
+      "nearNoseY": 1.41
+    },
+    {
+      "frame": 389,
+      "hookToWing": 22.2031,
+      "nearNoseY": 1.26
+    },
+    {
+      "frame": 390,
+      "hookToWing": 22.0595,
+      "nearNoseY": 1.14
+    }
+  ],
+  "approach": [
+    {
+      "frame": 521,
+      "corneaOrigin": [
+        -1.01,
+        18.06,
+        -54.92
+      ],
+      "nearWing": [
+        0.76,
+        -2.06,
+        -6.11
+      ]
+    },
+    {
+      "frame": 538,
+      "corneaOrigin": [
+        -2.41,
+        9.35,
+        -39.28
+      ],
+      "nearWing": [
+        0.74,
+        -2.08,
+        -6.11
+      ]
+    },
+    {
+      "frame": 547,
+      "corneaOrigin": [
+        -1.54,
+        5.16,
+        -25.8
+      ],
+      "nearWing": [
+        0.74,
+        -2.09,
+        -6.11
+      ]
+    },
+    {
+      "frame": 552,
+      "corneaOrigin": [
+        -0.95,
+        3.14,
+        -17.87
+      ],
+      "nearWing": [
+        0.74,
+        -2.09,
+        -6.11
+      ]
+    },
+    {
+      "frame": 557,
+      "corneaOrigin": [
+        -0.24,
+        1.43,
+        -11.1
+      ],
+      "nearWing": [
+        0.74,
+        -2.09,
+        -6.11
+      ]
+    },
+    {
+      "frame": 562,
+      "corneaOrigin": [
+        0.19,
+        0.65,
+        -7.91
+      ],
+      "nearWing": [
+        0.74,
+        -2.1,
+        -6.11
+      ]
+    },
+    {
+      "frame": 566,
+      "corneaOrigin": [
+        0.24,
+        0.63,
+        -7.55
+      ],
+      "nearWing": [
+        0.74,
+        -2.1,
+        -6.11
+      ]
+    },
+    {
+      "frame": 570,
+      "corneaOrigin": [
+        0.27,
+        0.71,
+        -7.42
+      ],
+      "nearWing": [
+        0.75,
+        -2.1,
+        -6.11
+      ]
+    }
+  ]
+}

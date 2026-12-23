@@ -1,0 +1,5 @@
+const p=require('puppeteer-core'),path=require('path'),fs=require('fs');
+module.exports=async function(view=[540,960]){
+const b=await p.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,userDataDir:path.join(__dirname,'chromeQ'),args:['--no-first-run','--disable-background-networking','--disable-extensions','--disable-background-timer-throttling','--disable-renderer-backgrounding','--ignore-gpu-blocklist','--enable-webgl','--enable-gpu','--use-angle=d3d11','--disable-component-update','--disable-sync','--mute-audio','--disable-dev-shm-usage'],defaultViewport:{width:view[0],height:view[1],deviceScaleFactor:1}});
+const [pg]=await b.pages();pg.on('console',v=>{if(!/ReadPixels|readPixels|canvas2d/.test(v.text()))console.log(v.type(),v.text().slice(0,2600))});pg.on('pageerror',e=>console.error('ERR',e));return {b,pg}
+};
