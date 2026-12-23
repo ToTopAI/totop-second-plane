@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-12-22T13:26:57.826165+00:00",
+  "inputs": [
+    {
+      "normalized": {
+        "audio_streams": [
+          {
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec": "aac",
+            "index": 1,
+            "sample_rate": "48000"
+          }
+        ],
+        "duration_seconds": 24.0,
+        "format": "mov,mp4,m4a,3gp,3g2,mj2",
+        "video_streams": [
+          {
+            "average_frame_rate": "24/1",
+            "codec": "h264",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "height": 1920,
+            "index": 0,
+            "pixel_format": "yuv420p",
+            "real_frame_rate": "24/1",
+            "rotation": null,
+            "width": 1080
+          }
+        ]
+      },
+      "path": "v06/第二架_舷窗版.mp4",
+      "probe": {
+        "chapters": [],
+        "format": {
+          "bit_rate": "31906075",
+          "duration": "24.000000",
+          "filename": "v06/第二架_舷窗版.mp4",
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "nb_streams": 2,
+          "probe_score": 100,
+          "size": "95718227",
+          "start_time": "0.000000",
+          "tags": {
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "major_brand": "isom",
+            "minor_version": "512",
+            "title": "第二架 · 云层之上的蛛网"
+          }
+        },
+        "streams": [
+          {
+            "avg_frame_rate": "24/1",
+            "bit_rate": "31645546",
+            "bits_per_raw_sample": "8",
+            "chroma_location": "left",
+            "closed_captions": 0,
+            "codec_long_name": "unknown",
+            "codec_name": "h264",
+            "codec_tag": "0x31637661",
+            "codec_tag_string": "avc1",
+            "codec_type": "video",
+            "coded_height": 1920,
+            "coded_width": 1080,
+            "color_primaries": "bt709",
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "display_aspect_ratio": "9:16",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 576000,
+            "extradata_size": 51,
+            "field_order": "progressive",
+            "film_grain": 0,
+            "has_b_frames": 2,
+            "height": 1920,
+            "id": "0x1",
+            "index": 0,
+            "is_avc": "true",
+            "level": 42,
+            "nal_length_size": "4",
+            "nb_frames": "576",
+            "pix_fmt": "yuv420p",
+            "profile": "100",
+            "r_frame_rate": "24/1",
+            "refs": 1,
+            "sample_aspect_ratio": "1:1",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "VideoHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/24000",
+            "width": 1080
+          },
+          {
+            "avg_frame_rate": "0/0",
+            "bit_rate": "254332",
+            "bits_per_sample": 0,
+            "channel_layout": "stereo",
+            "channels": 2,
+            "codec_long_name": "unknown",
+            "codec_name": "aac",
+            "codec_tag": "0x6134706d",
+            "codec_tag_string": "mp4a",
+            "codec_type": "audio",
+            "disposition": {
+              "attached_pic": 0,
+              "captions": 0,
+              "clean_effects": 0,
+              "comment": 0,
+              "default": 1,
+              "dependent": 0,
+              "descriptions": 0,
+              "dub": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "karaoke": 0,
+              "lyrics": 0,
+              "metadata": 0,
+              "multilayer": 0,
+              "non_diegetic": 0,
+              "original": 0,
+              "still_image": 0,
+              "timed_thumbnails": 0,
+              "visual_impaired": 0
+            },
+            "duration": "24.000000",
+            "duration_ts": 1152000,
+            "extradata_size": 5,
+            "id": "0x2",
+            "index": 1,
+            "initial_padding": 0,
+            "nb_frames": "1126",
+            "profile": "1",
+            "r_frame_rate": "0/0",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "tags": {
+              "handler_name": "SoundHandler",
+              "language": "und",
+              "vendor_id": "[0][0][0][0]"
+            },
+            "time_base": "1/48000"
+          }
+        ]
+      },
+      "sha256": "aa4f78d6ad261314e1ea7a5c2d37717dc803859f67fd7c6223baa1f7f9363368",
+      "volume_scans": [
+        {
+          "output": "[Parsed_volumedetect_0 @ 000001849eac0740] n_samples: 0\n[Parsed_volumedetect_0 @ 000001849eca0f40] n_samples: 2304000\n[Parsed_volumedetect_0 @ 000001849eca0f40] mean_volume: -17.7 dB\n[Parsed_volumedetect_0 @ 000001849eca0f40] max_volume: -2.2 dB\n[Parsed_volumedetect_0 @ 000001849eca0f40] histogram_2db: 818\n[Parsed_volumedetect_0 @ 000001849eca0f40] histogram_3db: 1832",
+          "stream_index": 1
+        }
+      ]
+    }
+  ]
+}
