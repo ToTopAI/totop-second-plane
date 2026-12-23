@@ -1,0 +1,55 @@
+window.reportPose=function(t){pose(t);let p=x=>[x.x,x.y,x.z].map(y=>+y.toFixed(2)),ra=x=>[...p(x),...p(x.clone().project(cam)).slice(0,2)];return {clock:t,time:+storyTime(t).toFixed(2),ik:limbs.slice(0,4).map(o=>[...o.bits.map(seg=>ra(world(seg))),ra(world(o.end))]),leg:limbs.slice(0,2).map(L=>L.bits.map(x=>Math.round(x.scale.y))),hook:ra(world(frontTip)),ag:ra(world(aTip)),bg:ra(world(bTip)),near:ra(world(bNose)),eye:ra(world(eyes[0])),Fov:+cam.fov.toFixed(2),fil:world(frontTip).distanceTo(world(aTip).lerp(world(bNose),.116)),shock:+world(aTip).y.toFixed(4)}};
+
+// The MP4 recorder uses linear shutter accumulation *inside* the same WebGL viewport.
+// Geometry, joints and optics are evaluated at the shutter times. No image warping.
+if(studio){
+ let layer=new T.WebGLRenderTarget(W,H,{samples:0,type:T.HalfFloatType,depthBuffer:false}),plateOut=new T.Scene();
+ let u={tx:{value:layer.texture},seed:{value:0},black:{value:0}};
+ let final=new T.ShaderMaterial({uniforms:u,depthWrite:false,depthTest:false,vertexShader:sv,fragmentShader:`
+ uniform sampler2D tx;uniform float seed,black;varying vec2 vUv;
+ float hash(vec2 p){vec3 h=fract(vec3(p.xyx)*.1031);h+=dot(h,h.yzx+33.33);return fract((h.x+h.y)*h.z);}
+ void main(){
+   vec2 px=vec2(1./1080.,1./1920.);
+   vec3 a=texture2D(tx,vUv).rgb;
+   vec3 mean=(texture2D(tx,vUv+px.xy).rgb+texture2D(tx,vUv-px.xy).rgb+texture2D(tx,vUv+vec2(px.x,-px.y)).rgb+texture2D(tx,vUv+vec2(-px.x,px.y)).rgb)*.25;
+   vec3 fine=clamp(a-mean,-.025,.053);
+   gl_FragColor=vec4(clamp(a+fine*.166,0.,1.),1.);
+   #include <colorspace_fragment>
+   float g=(hash(gl_FragCoord.xy+seed)-.5)*.013;
+   gl_FragColor.rgb=(gl_FragColor.rgb+g)*(1.-black);
+ }`});
+ mesh("Viewing transform",new T.PlaneGeometry(2,2),final,plateOut);
+ let setAdd=(on)=>{
+  screen.transparent=on;screen.blending=on?T.CustomBlending:T.NoBlending;
+  screen.blendEquation=T.AddEquation;screen.blendSrc=screen.blendDst=T.OneFactor;screen.needsUpdate=true
+ };
+ let holding=false;
+ window.shutter=(idx)=>{
+  if(!holding){setAdd(true);holding=true}
+  let tm=idx/FPS;
+  let steps=2;
+  if(idx===0||idx===50||idx===51||idx===98||idx===99||idx>=570)steps=1;
+  else if((tm>16.56&&tm<17.85)||(tm>20.25&&tm<21.73))steps=7;
+  else if(tm>=10.28&&tm<14.3)steps=6;
+  else if((tm>7.26&&tm<10.28)||tm<1.26||(tm>3.09&&tm<4.58)||(tm>14.24&&tm<16.6)||(tm>18.24&&tm<20.31)||(tm>22.48&&tm<23.42))steps=4;
+  let aperture=.456-.109*bell(tm,17.244,.38)-.143*bell(tm,20.502,.142);
+  G.setRenderTarget(layer);G.setClearColor(0x000000,0);G.clear(true,false,false);
+  P.wt.value=1/steps;
+  for(let j=0;j<steps;j++){
+   let ti=tm+aperture*((j+.5)/steps-.5)/FPS;
+   cloudJitter.value=(j+.5)/steps;pose(ti);
+   if(steps>1){
+    // Stratify subpixel positions to resolve guard hairs and oblique thread highlights.
+    let ix=(j*([1,1,1,2,3,2,5,3][steps]||1))%steps;
+    cam.projectionMatrix.elements[8]+=1.47*((ix+.5)/steps-.5)/W;
+    cam.projectionMatrix.elements[9]+=1.47*((j+.5)/steps-.5)/H;
+    cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();
+   }
+   viewport();
+   G.autoClear=false;G.setRenderTarget(layer);G.render(cinema,flatCam);G.autoClear=true
+  }
+  u.seed.value=idx%47;u.black.value=idx>=571?1:0;
+  G.setRenderTarget(null);G.render(plateOut,flatCam);
+  return steps
+ }
+}

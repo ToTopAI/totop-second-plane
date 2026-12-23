@@ -1,0 +1,157 @@
+"""The second aircraft. 48 kHz 24-second cabin perspective, procedural foley only.
+Cues match frame numbers in the 24 fps viewport version. No external clips or vocals.
+"""
+import numpy as np
+from scipy.signal import butter,sosfilt,lfilter,iirpeak,fftconvolve
+from scipy.io.wavfile import write
+from pathlib import Path
+rng=np.random.default_rng(2171307)
+S=48000; duration=24.; N=int(duration*S); t=np.arange(N)/S; Y=np.zeros((N,2)); pi=np.pi;tau=2*pi
+def env(x,a,b):
+ r=np.clip((x-a)/(b-a),0,1);return r*r*(3-2*r)
+def curve(x,kv):
+ from scipy.interpolate import PchipInterpolator
+ return PchipInterpolator(*zip(*kv))(x.clip(kv[0][0],kv[-1][0]))
+def osc(x,freq,phase=0):
+ f=np.asarray(freq)
+ return np.sin(np.cumsum(f)*tau/S+phase) if f.ndim else np.sin(tau*x*freq+phase)
+def band(x,lo,hi):
+ n=sosfilt(butter(3,[lo,hi],fs=S,btype="bandpass",output="sos"),rng.normal(size=len(x)))
+ return n/max(.0000001,n.std())
+def pan(x,p=0):return np.stack([x*np.sqrt((1-p)*.5),x*np.sqrt((1+p)*.5)],axis=-1)
+def put(sig,p=0,at=0):
+ k=int(round(S*at));n=min(len(sig),N-k)
+ if n>0:Y[k:k+n]+=pan(sig,p)[:n]
+def local(d):return np.arange(int(S*d))/S
+def peak(x,m,s):return np.exp(-np.square((x-m)/s))
+def gust(at,d,g,p,lo,hi):
+ x=local(d);s=band(x,lo,hi)+.153*band(x,hi*.72,hi*3.47)+.045*band(x,hi*2.1,hi*10)
+ put(g*s*np.sin(np.pi*x/d)**2,p,at)
+def rattle(at,d,vol,position,n=31):
+ for _ in range(int(n*d)):
+  j=rng.uniform(.001,d)
+  z=local(.112);f=rng.uniform(410,1060)
+  s=.33*band(z,230,1020)+.46*band(z,360,3160)+.053*band(z,5100,9400)+.27*osc(z,f)+.18*osc(z,f*1.863)
+  a=(1-np.exp(-1810*z))*np.exp(-z*rng.uniform(69,244))
+  put(s*a*vol*rng.uniform(.26,1.)*(1-j/d)**.72,np.clip(position+rng.uniform(-.28,.28),-.94,.94),at+j)
+def tear(at,d,v,p,h=1):
+ x=local(d);z=(np.maximum(0,np.sin(pi*x/d))**.8)
+ m=np.maximum(0,band(x,16,46)+.5*band(x,63,119))**1.4
+ s=band(x,118*h,511*h)+.34*band(x,441*h,983*h)+.17*band(x,1000*h,4000*h)
+ put(s*z*(.29+.33*m)*v,p,at)
+def strut(at,d,v,p,scale=1,reverse=False):
+ # Slow bending metal. A pulse train excites several short resonances.
+ x=local(d);z=np.linspace(0,1,len(x))
+ rate=scale*(19+19*env(z,.0,.36)-21*env(z,.32,.95)+.8*band(x,6,24)+1.28*band(x,22,94))
+ if reverse:rate=rate[::-1]
+ impulses=(np.maximum(0,osc(x,rate))**13-.09)*(.64+.26*band(x,27,619))
+ s=band(x,55,323)*.047
+ for f,q,g in [(115.77,6,.53),(237.6,8,.39),(312,14,.32),(579,17,.23),(693,14,.27),(1201,24,.12),(2630,24,.06)]:
+  y=lfilter(*iirpeak(f*scale,q,fs=S),impulses)
+  s+=g*y/max(1e-5,y.std())
+ put(v*s*np.maximum(0,np.sin(pi*z))**1.6,p,at)
+def buck(at,v,p=.28,scale=1):
+ # Leading click, lower slam and secondary response lag the web by six frames.
+ x=local(2.55);u=x/scale
+ a=(1-np.exp(-191*x))*np.exp(-5.17*u)
+ base=osc(x,44/scale+88*np.exp(-46*u))*.57+osc(x,83/scale+26*np.exp(-22*u))*.34+band(x,46,142)*.37
+ b=(.391*band(x,92,367)+.22*band(x,315,1030)+.08*band(x,1200,6600))*np.exp(-21.5*u)*(1-np.exp(-898*u))
+ put((a*base+b)*v,p,at)
+ put(v*(.26*band(x,46,236)+.19*osc(x,66/scale))*a,p*-.36,at+.135)
+ rattle(at+.007,.66,.153*v,p,58)
+def snap(at,v,p=.23,scale=1):
+ # A split fibre breaking in slow arcs. No elastic cartoon pitch-drop.
+ x=local(.94)
+ s=.68*band(x,237,1900)*np.exp(-x*63)+.216*band(x,1230,8300)*np.exp(-x*110)
+ for f,q,w in [(195,10.6,.27),(279.4,15,.23),(472.87,12.7,.1),(1281,23.7,.074),(2180,31.4,.051)]:
+  g=scale*f*(1-.083*np.exp(-32*x)+.008*np.sin(47*x)+.017*env(x,.09,.42))
+  s+=osc(x,g+band(x,7,175)*2.2)*w*np.exp(-x*q)
+ put(v*(1-np.exp(-1420*x))*s,p,at)
+ rattle(at+.031,.23,.125*v,p,97)
+def strain(at,d,vol,pitch,l=-.1,r=.32):
+ x=local(d);frac=x/d
+ # Woven high partials; energy runs down the network before the large movement.
+ drift=1+.032*np.sin(7.8*x+.3)+.016*np.sin(19.4*x)+.09*env(frac,.1,.83)+.024*band(x,1.95,8.2)
+ s=band(x,pitch*.56,pitch*2.38)*.13
+ for q,w in [(1.,.62),(1.483,.41),(2.015,.31),(3.118,.089),(4.96,.071)]:
+  s+=w*osc(x,q*pitch*drift,rng.random()*pi)*(.8+.22*band(x,2.4,19.3))
+ put(s*vol*(np.maximum(0,np.sin(pi*frac))**1.86),l+(r-l)*frac,at)
+# The cabin is the one stable acoustic point of view, including the cut-in.
+cab=curve(t,[(0,.78),(.93,.94),(2.34,.78),(4.33,.72),(5.2,.65),(6.14,.39),(7.42,.091),(8.16,.37),(9.42,.43),(11.6,.32),(12.91,.177),(13.85,.092),(14.39,.70),(15.82,.63),(16.65,.88),(18.12,.59),(19.26,.268),(20.13,.042),(20.5,.51),(21.21,.81),(21.9,.56),(22.77,.29),(23.65,.115)])
+flutter=.89+.048*np.sin(tau*.787*t)+.021*np.sin(tau*1.41*t)+.062*band(t,.65,2.15)
+for p in [-.74,.67]:
+ air=band(t,85,443)*.042+band(t,471,2133)*.016+band(t,2019,7310)*.0048+band(t,36,111)*.036
+ put(cab*air*flutter,p)
+rpm=1+.0048*np.sin(1.6*t)+.0027*np.sin(3.51*t)+.022*env(t,16.38,17.31)+.066*env(t,20.47,22.06)
+for i,(p,f,g) in enumerate([(.24,77.1,.049),(-.21,82.2,.028),(.14,154.12,.024),(.28,239.4,.011),(.32,477.8,.0044),(-.34,854.4,.0036)]):
+ put(cab*g*osc(t,f*rpm+band(t,.1,.88)*.36),p)
+gust(-0.,1.48,.053,.19,122,712)
+rattle(.36,.389,.031,.14);strut(.472,.49,.018,.29,2.17)
+# Still engines. A single loose line vibrates, far behind the glass.
+strain(1.17,2.96,.021,146.4,-.58,.52)
+tear(2.94,.69,.011,.3,1.3)
+snap(3.712,.073,.37,1.464)
+buck(3.766,.072,.34,.898)
+gust(3.65,1.62,.029,.46,93,249)
+# Cloud-to-cloud sunlight. Three strands catch at different depths.
+for i,(at,f) in enumerate([(4.11,172.41),(4.68,254.4),(5.14,348.7),(5.636,521.62),(6.09,702.34)]):
+ strain(at,7.58-at,.029*.803**i,f,-.83+i*.19,.69-.18*i)
+for a in (4.57,5.21,6.25,6.32,6.52,7.04):rattle(a,.174,.022,.43-(a-4.3)*.31,47)
+# The weight of the foot enters the far end of the network.
+snap(7.46,.119,.36,.78);gust(6.84,2.89,.067,.49,48,146)
+strut(7.77,1.49,.044,.46,.77)
+# Physical tip crosses the distant fan at frame 201, then loads the wing.
+snap(201/24,.165,.41,1.167)
+tear(201/24,.49,.032,.35,.94)
+buck(8.965,.224,.39,1.11);snap(8.929,.057,.31,.819)
+tear(8.92,.81,.025,.42,.68)
+gust(8.91,3.37,.071,-.37,34,174)
+# High mass, bowing subsonic floor of the fuselage, not a monster roar.
+drone=curve(t,[(0,.01),(1.78,.146),(3.67,.25),(5.19,.399),(6.21,.53),(7.46,.138),(8.19,.66),(9.72,.45),(11.29,.79),(12.52,.81),(13.89,.073),(14.58,.68),(15.62,.54),(16.72,.59),(18.4,.75),(19.55,.34),(20.19,.02),(21.04,.92),(22.27,.71),(23.61,.12)])
+for i,f in enumerate([39.22,58.81,78.37,80.26,118.6,194.3]):
+ put(.0602*.827**i*osc(t,f*(1+.012*np.sin(.99*t+i)))*drone,.19*(i-2))
+x=local(4.59)
+for i,f in enumerate([49.13,53.76,98.27,146.8,190.8]):
+ drift=(1.21-.23*env(x,.15,3.67)+.011*np.sin(8.45*x))
+ put(osc(x,f*drift)*np.maximum(0,np.sin(pi*x/x[-1]))**1.92*.043*.846**i,-.37+.159*i,9.324)
+strut(10.235,1.71,.018,-.41,.613);gust(11.44,1.65,.024,.32,83,426)
+strain(12.03,1.92,.019,196.10,.26,.068);strut(13.069,.783,.010,.39,1.47)
+# Frames 339 / 345 and 486 / 492. Same event, first distant and then our wing.
+for at,v,p in [(339/24,.517,.39),(486/24,.944,-.124)]:
+ tear(at-.273,.32,.083*v,p,.81);snap(at,.622*v,p,.89);buck(at+.25,v*.778,p,1.16)
+ strut(at+.228,.823,.061*v,p,.97)
+ rattle(at+.275,.69,.125*v,p,34);gust(at+.041,1.73,.081*v,p,44,247)
+tear(14.61,1.219,.051,-.47,.786)
+gust(14.33,1.98,.071,-.385,73,435)
+x=local(1.22);z=x/x[-1];a=np.maximum(0,np.sin(pi*z))**1.37
+put((osc(x,214+121*env(z,0,.89)+3*np.cos(45*x))*.016+band(x,500,3800)*.009)*a,-.54+z*1.1,15.326)
+snap(16.5,.243,.62,1.51);buck(16.507,.263,.64,.639);rattle(16.594,.521,.095,.52)
+strut(16.63,.97,.029,.58,1.11);strain(17.49,1.86,.026,244.6,.48,-.27)
+gust(17.26,2.51,.102,-.44,38,142);tear(18.54,.86,.056,-.27,.67)
+# The outside of the hook scrapes at frame 455; the inside seats on frame 462.
+snap(455/24,.179,-.37,1.47);tear(455/24,.233,.021,-.33,1.41)
+snap(462/24,.109,-.26,1.12);rattle(19.301,.315,.056,.19)
+strut(19.43,.744,.03,.42,1.14,True)
+gust(20.41,2.74,.118,-.23,28,134);tear(20.5,1.38,.077,.16,.565)
+rattle(20.539,.91,.127,-.515);buck(21.286,.272,.06,1.37)
+strut(20.538,1.96,.069,.27,.612)
+strain(21.275,2.48,.039,123.1,-.43,.62)
+tear(22.21,.79,.019,-.23,1.19)
+# Pull all high frequencies out of the cabin as the reflection comes into focus.
+x=local(2.52);q=env(x,.79,2.33)
+put(.036*osc(x,48.5+12.6*q)*env(x,0,.36)*env(x,2.39,2.21)+.011*osc(x,739.+7*q)*q,-.03,21.33)
+put(.011*band(x,140,441)*q,.31,21.33)
+# Small, uneven cabin reflections. Mechanical structure travels ahead of the air.
+dry=Y.copy()
+for delay,l,r in [(7.1,.129,.142),(13.6,.11,.097),(31.1,.094,.083),(54.5,.051,.057),(73.2,.034,.032),(117.0,.021,.019)]:
+ k=round(delay/1000*S);Y[k:]+=dry[:-k,::-1]*np.array((l,r))
+ir=local(.74)
+for ch in range(2):
+ g=band(ir,131,3110)*env(ir,.019,.046)*np.exp(-ir*10.6);g=g*.153/max(np.linalg.norm(g),.01)
+ Y[:,ch]+=fftconvolve(dry[:,1-ch],g,mode='full')[:N]
+Y=sosfilt(butter(3,30,fs=S,btype='highpass',output='sos'),Y,axis=0)
+Y+=.237*np.tanh(3.6*sosfilt(butter(3,131,fs=S,output="sos"),Y,axis=0))*.38
+Y*=((1-env(t,23.783,23.814))*env(t,0,.036)*(1-.679*env(t,19.8,20.19)*(1-env(t,20.201,20.249)))*(1-.327*env(t,13.29,13.893)*(1-env(t,13.95,14.121))))[:,None]
+Y=np.tanh(1.61*Y)
+assert np.isfinite(Y).all()
+write('scene.wav',S,Y.astype('float32'))
