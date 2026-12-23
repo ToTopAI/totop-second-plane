@@ -1,0 +1,15 @@
+{
+  "frameCount": 576,
+  "unityPTS": true,
+  "ptsBase": "1/24000",
+  "blackFrames": [
+    571,
+    572,
+    573,
+    574,
+    575
+  ],
+  "observations": 576,
+  "YminUntilCut": 56.3693,
+  "Ymax": 146.75
+}

@@ -1,0 +1,219 @@
+{
+  "film": "第二架",
+  "cut": "06 舷窗",
+  "target": "手机竖屏",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "interval": "从 0 起算，起帧含，止帧不含",
+  "frames": 576,
+  "duration": 24,
+  "engine": "Three.js / WebGL 2",
+  "master": "../第二架_舷窗版.mp4",
+  "audio": {
+    "path": "../03_三维预演/源文件/amb.m4a",
+    "rateHz": 48000,
+    "channels": 2,
+    "in": 0,
+    "end": 1152000,
+    "replaceSegmentTracks": true
+  },
+  "camera": "一个舱内视点，两次变焦，放下时退回广角，全程不切第三视角。",
+  "beats": [
+    {
+      "id": "01",
+      "title": "远处那架飞机",
+      "first": 0,
+      "end": 37,
+      "durationFrames": 37,
+      "poster": 18
+    },
+    {
+      "id": "02",
+      "title": "停住了",
+      "first": 37,
+      "end": 55,
+      "durationFrames": 18,
+      "poster": 49
+    },
+    {
+      "id": "03",
+      "title": "放大，再放大",
+      "first": 55,
+      "end": 122,
+      "durationFrames": 67,
+      "poster": 99
+    },
+    {
+      "id": "04",
+      "title": "手机落下",
+      "first": 122,
+      "end": 162,
+      "durationFrames": 40,
+      "poster": 142
+    },
+    {
+      "id": "05",
+      "title": "窗外全是网",
+      "first": 162,
+      "end": 201,
+      "durationFrames": 39,
+      "poster": 182
+    },
+    {
+      "id": "06",
+      "title": "顺着那条腿",
+      "first": 201,
+      "end": 339,
+      "durationFrames": 138,
+      "poster": 318
+    },
+    {
+      "id": "07",
+      "title": "第一架",
+      "first": 339,
+      "end": 396,
+      "durationFrames": 57,
+      "poster": 377
+    },
+    {
+      "id": "08",
+      "title": "粘住",
+      "first": 396,
+      "end": 452,
+      "durationFrames": 56,
+      "poster": 435
+    },
+    {
+      "id": "09",
+      "title": "挑起",
+      "first": 452,
+      "end": 486,
+      "durationFrames": 34,
+      "poster": 465
+    },
+    {
+      "id": "10",
+      "title": "第二架",
+      "first": 486,
+      "end": 576,
+      "durationFrames": 90,
+      "poster": 541
+    }
+  ],
+  "cuts": [
+    {
+      "id": "C1",
+      "clip": "Sight6",
+      "srcFirst": 0,
+      "srcEnd": 113,
+      "outFirst": 0,
+      "outEnd": 113
+    },
+    {
+      "id": "C2",
+      "clip": "Dip6",
+      "srcFirst": 0,
+      "srcEnd": 24,
+      "outFirst": 113,
+      "outEnd": 137
+    },
+    {
+      "id": "C3",
+      "clip": "Sight6",
+      "srcFirst": 137,
+      "srcEnd": 156,
+      "outFirst": 137,
+      "outEnd": 156
+    },
+    {
+      "id": "C4",
+      "clip": "Room6",
+      "srcFirst": 0,
+      "srcEnd": 122,
+      "outFirst": 156,
+      "outEnd": 278
+    },
+    {
+      "id": "C5",
+      "clip": "Reach6",
+      "srcFirst": 0,
+      "srcEnd": 118,
+      "outFirst": 278,
+      "outEnd": 396
+    },
+    {
+      "id": "C6",
+      "clip": "Bite6",
+      "srcFirst": 0,
+      "srcEnd": 180,
+      "outFirst": 396,
+      "outEnd": 576
+    }
+  ],
+  "cues": [
+    {
+      "event": "翼尖受阻",
+      "frame": 37,
+      "audioSample": 74000
+    },
+    {
+      "event": "视点向后撤",
+      "frame": 122,
+      "audioSample": 244000
+    },
+    {
+      "event": "玻璃边框之后回到广角",
+      "frame": 140,
+      "audioSample": 280000
+    },
+    {
+      "event": "远端收紧",
+      "frame": 339,
+      "audioSample": 678000
+    },
+    {
+      "event": "远机侧翻",
+      "frame": 345,
+      "audioSample": 690000
+    },
+    {
+      "event": "第一根丝挂住",
+      "frame": 407,
+      "audioSample": 814000
+    },
+    {
+      "event": "主丝束拍上翼面",
+      "frame": 415,
+      "audioSample": 830000
+    },
+    {
+      "event": "十处全部黏住",
+      "frame": 427,
+      "audioSample": 854000
+    },
+    {
+      "event": "弯钩挑丝",
+      "frame": 462,
+      "audioSample": 924000
+    },
+    {
+      "event": "近端收紧",
+      "frame": 486,
+      "audioSample": 972000
+    },
+    {
+      "event": "本机提翼",
+      "frame": 492,
+      "audioSample": 984000
+    },
+    {
+      "event": "切黑",
+      "frame": 571,
+      "audioSample": 1142000
+    }
+  ],
+  "source": "../03_三维预演/源文件/flight.js",
+  "rebuild": "../03_三维预演/源文件/工程说明.md",
+  "cameraPreset": "不使用手指、操作界面、字幕、旁白或配乐。"
+}

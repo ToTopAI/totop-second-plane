@@ -1,0 +1,107 @@
+{
+  "method": "Comparison of channel RMS in PCM. Mono 220 to 8000 Hz is a diagnostic approximation only.",
+  "seconds": 24.0,
+  "lrCorr": 0.84,
+  "monoLossDb": 0.36,
+  "marks": [
+    {
+      "at": 1.542,
+      "peak5ms": 1.652,
+      "leadDB": -25.481,
+      "hitDB": -25.707,
+      "delta": -0.2
+    },
+    {
+      "at": 4.708,
+      "peak5ms": 4.733,
+      "leadDB": -26.186,
+      "hitDB": -28.12,
+      "delta": -1.9
+    },
+    {
+      "at": 5.083,
+      "peak5ms": 5.193,
+      "leadDB": -26.872,
+      "hitDB": -25.102,
+      "delta": 1.8
+    },
+    {
+      "at": 14.125,
+      "peak5ms": 14.135,
+      "leadDB": -31.18,
+      "hitDB": -22.864,
+      "delta": 8.3
+    },
+    {
+      "at": 14.375,
+      "peak5ms": 14.38,
+      "leadDB": -25.678,
+      "hitDB": -21.18,
+      "delta": 4.5
+    },
+    {
+      "at": 16.958,
+      "peak5ms": 16.978,
+      "leadDB": -22.443,
+      "hitDB": -21.755,
+      "delta": 0.7
+    },
+    {
+      "at": 17.125,
+      "peak5ms": 17.115,
+      "leadDB": -22.073,
+      "hitDB": -22.214,
+      "delta": -0.1
+    },
+    {
+      "at": 17.292,
+      "peak5ms": 17.282,
+      "leadDB": -22.078,
+      "hitDB": -21.565,
+      "delta": 0.5
+    },
+    {
+      "at": 17.458,
+      "peak5ms": 17.493,
+      "leadDB": -21.73,
+      "hitDB": -22.689,
+      "delta": -1.0
+    },
+    {
+      "at": 17.792,
+      "peak5ms": 17.792,
+      "leadDB": -23.761,
+      "hitDB": -25.029,
+      "delta": -1.3
+    },
+    {
+      "at": 19.25,
+      "peak5ms": 19.25,
+      "leadDB": -25.16,
+      "hitDB": -27.738,
+      "delta": -2.6
+    },
+    {
+      "at": 20.25,
+      "peak5ms": 20.25,
+      "leadDB": -30.021,
+      "hitDB": -17.632,
+      "delta": 12.4
+    },
+    {
+      "at": 20.5,
+      "peak5ms": 20.505,
+      "leadDB": -22.339,
+      "hitDB": -18.605,
+      "delta": 3.7
+    },
+    {
+      "at": 23.583,
+      "peak5ms": 23.588,
+      "leadDB": -21.107,
+      "hitDB": -20.422,
+      "delta": 0.7
+    }
+  ],
+  "afterFadeMax": -121.9
+}

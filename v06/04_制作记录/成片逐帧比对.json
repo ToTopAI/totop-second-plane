@@ -1,0 +1,16 @@
+{
+  "parts": [
+    113,
+    24,
+    19,
+    122,
+    118,
+    180
+  ],
+  "compared": 576,
+  "changedFrames": 0,
+  "startOfLastPart": 396,
+  "method": "Decoded YUV frame match in sequence",
+  "audio": "Decoded continuous stereo PCM matches original",
+  "audioHash": "SHA256=52323424b66d0e9438457de54912b351b33cb04498c0b9cf4dff26eeee5f02e5"
+}
